@@ -21,6 +21,7 @@ const SOURCE = {
 
 const SAGE_ADVICE = {
     ISSUE_158: {id: "Sage Advice #158", title: "Dragon Magazine #158: Sage Advice"}, // June 1990
+    ISSUE_224: {id: "Sage Advice #224", title: "Dragon Magazine #224: Sage Advice"}, // December 1990
 }
 
 const GAME_SYSTEM = {

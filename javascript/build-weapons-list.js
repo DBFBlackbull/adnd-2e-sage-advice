@@ -7,6 +7,7 @@ const htmlFolder = path.join(sourceFolder, 'html');
 const pugFolder = path.join(sourceFolder, 'pug');
 
 const {SOURCE, SAGE_ADVICE, HANDEDNESS} = require(path.join(jsFolder, 'constants.js'));
+const dragonMagazines = require(path.join(jsFolder, 'sources','sage-advice.js'));
 const weapons = require(path.join(jsFolder, 'sources','weapons.js'));
 
 // const booksPriority = [
@@ -39,6 +40,7 @@ const bookPriority = [
     SAGE_ADVICE.ISSUE_158, // 1990 June
     SOURCE.WIZARDS_HANDBOOK, // 1990 June
     SOURCE.AEG, // 1991 July
+    SAGE_ADVICE.ISSUE_224 // 1995 December
 ]
 for (const [weaponKey, weaponObj] of Object.entries(weapons)) {
     let fileName = weaponKey.replaceAll("_", "-").toLowerCase()

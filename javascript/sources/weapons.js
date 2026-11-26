@@ -1,4 +1,11 @@
-const {SOURCE, CURRENCY, SIZE, WEAPON_TYPE, HANDEDNESS, STRENGTH_BONUS, SAGE_ADVICE} = require('../constants')
+const {SOURCE, CURRENCY, SIZE, WEAPON_TYPE, HANDEDNESS, STRENGTH_BONUS, SAGE_ADVICE, } = require('../constants')
+const {DRAGON_MAGAZINES} = require('sage-advice')
+
+function convertSageAdvice(magazine, issue, question) {
+    for (const magazine in DRAGON_MAGAZINES) {
+        
+    }
+}
 
 class Range {
     constructor(short, medium, long, extreme) {
