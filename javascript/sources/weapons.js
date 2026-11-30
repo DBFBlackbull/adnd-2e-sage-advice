@@ -1,9 +1,15 @@
 const {SOURCE, CURRENCY, SIZE, WEAPON_TYPE, HANDEDNESS, STRENGTH_BONUS, SAGE_ADVICE, } = require('../constants')
-const {DRAGON_MAGAZINES} = require('sage-advice')
+const DRAGON_MAGAZINES = require('./sage-advice')
 
-function convertSageAdvice(magazine, issue, question) {
-    for (const magazine in DRAGON_MAGAZINES) {
-        
+function convertSageAdvice(issue, question) {
+    let advice = DRAGON_MAGAZINES[issue].sage_advice[question];
+    return {
+        pages: [advice.page_number],
+        text: [
+            `**${advice.question}**`,
+            ...advice.answer,
+        ],
+        comment: advice.comment
     }
 }
 
@@ -1533,6 +1539,11 @@ WEAPONS.Bill_guisarme[SOURCE.PHB.id] = new Weapon({
     ]
 })
 
+const PHB_POLEARM_FAUCHARD = {
+    pages: [98],
+    text: [`**Fauchard:** An outgrowth of the sickle and scythe, the fauchard is a long, inward curving blade mounted on a shaft 6 to 8 feet long. It can slash or thrust, although the inward curving point makes thrusting rather ineffective. Its advantage is that a peasant can easily convert his common scythe into this weapon of war.`]
+}
+
 WEAPONS.Fauchard[SOURCE.PHB.id] = new Weapon({
     name: "Fauchard",
     sorting_group: "Polearm",
@@ -1553,10 +1564,7 @@ WEAPONS.Fauchard[SOURCE.PHB.id] = new Weapon({
     ),
 
     descriptions: [
-        {
-            pages: [98],
-            text: [`**Fauchard:** An outgrowth of the sickle and scythe, the fauchard is a long, inward curving blade mounted on a shaft 6 to 8 feet long. It can slash or thrust, although the inward curving point makes thrusting rather ineffective. Its advantage is that a peasant can easily convert his common scythe into this weapon of war.`]
-        }
+        PHB_POLEARM_FAUCHARD
     ],
 
     images: [
@@ -1584,10 +1592,7 @@ WEAPONS.Fauchard_fork[SOURCE.PHB.id] = new Weapon({
     ),
 
     descriptions: [
-        {
-            pages: [98],
-            text: [`**Fauchard:** An outgrowth of the sickle and scythe, the fauchard is a long, inward curving blade mounted on a shaft 6 to 8 feet long. It can slash or thrust, although the inward curving point makes thrusting rather ineffective. Its advantage is that a peasant can easily convert his common scythe into this weapon of war.`]
-        }
+        PHB_POLEARM_FAUCHARD
     ],
 })
 
@@ -4694,12 +4699,7 @@ WEAPONS.Scythe[SAGE_ADVICE.ISSUE_158.id] = new Weapon({
     pages: [71],
 
     descriptions: [
-        {
-            pages: [71],
-            text: [
-                `... In a character's hands, a scythe makes a cumbersome weapon at best. I suggest the following statistics: cost 5 gp; weight 7 lbs.; size L; type P/S (the blade has both a curved cutting edge and a sharp point); speed factor 10; damage 2d4 (S-M)/1dG (L).`
-            ]
-        }
+        convertSageAdvice(158, 0),
     ],
 
     comment: `The release of this magazine comes only one month after the release of *The Complete Priest's Handbook*. It is very likely that the question for this Sage Advice was posted and answered well before the *Priest's Handbook* was released, or that Skip Williams was not aware of of the statistics of the book. The Sage Advice really says "1dG", clearly a typo.`
