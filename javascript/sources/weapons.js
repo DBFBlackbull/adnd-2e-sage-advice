@@ -454,6 +454,7 @@ WEAPONS.Claymore = {};
 WEAPONS.Cutlass = {};
 WEAPONS.Drusus = {};
 WEAPONS.Falchion = {};
+WEAPONS.Gladius = {};
 WEAPONS.Katana = {
     grip: {
         [HANDEDNESS.ONE_HANDED.id]: {},
@@ -3622,6 +3623,37 @@ WEAPONS.Short_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59]
 })
 
+const AEG_SWORD_DRUSUS = {
+    pages: [96, 98],
+    text: [
+        `**Drusus**`,
+        `The Drusus is a Gladius (short sword) of Exceptional quality (as per the types of weapon quality described in the *Character Creation* chapter of this rule book). It looks just like an ordinary gladius; only be testing the sharpness of the blade can someone tell the difference. The Drusus has been forged so that the metal is better-tempered and holds an edge better, and then sharpened until it has a razorlike edge.`,
+        `Because of this, it does +1 damage and confers a non-magical +1 to hit over the normal gladius. (This means the wielding character gets a +1 to hit when using the weapon, but the weapon does not give him the ability to hit monsters which require magical weapons to affect.)`,
+        `The Drusus also has a disadvantage. In order to keep its keen edge, it must be regularly sharpened with a lot more attention and time than an ordinary weapon requires. After any day in which the Drusus has been fought with (even one attack!), someone with either the Armorer or Weaponsmithing nonweapon proficiency, must sharpen the blade for half an hour... or, on the next day, it will act as an ordinary short sword (losing its to-hit and damage bonus) until it is so sharpened.`,
+        `Exposure to high heat (a smith's forge, dragon's breath, lava, etc.) will ruin the temper on a Drusus, turning it into an ordinary short sword and forever destroying its to-hit and damage bonus.`,
+        `The Drusus uses the same weapon proficiency as the short sword. If a character can use a short sword, he can use a Drusus with equal proficiency. Weapon specialization with one does transfer to the other.`,
+        `In cultures where there are gladiators, any weaponsmith with a weaponsmithing ability check of 14 or better can make a Drusus for the cost shown. These weapons are seldom exported, as local demand is high for the few made. A foreign weaponsmith could not make on merely if it were described to him; he would have to study with a local weaponsmith. Having done so, he could make the weapon.`
+    ]
+}
+
+WEAPONS.Gladius[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
+    name: "Gladius",
+    pages: [],
+
+    descriptions: [
+        {
+            pages: [94],
+            text: [
+                `**Gladiator Weapons**`,
+                `Gladiators are trained in a variety of weapons. In addition to the new weapons on the chart above, gladiators can be trained in the following, more commonly-available, weapons: Long bow (any type), Short bow (any type), Dagger, Footman's flail, Knife, Halberd, Scourge, Scimitar, Short sword, Spear, Trident, and Whip.`,
+                `The short sword used by gladiators, incidentally, is a short, straight-bladed weapon sharpened on both edges: it Is called the *gladius,* and gladiators take their name from It. The gladius has the characteristics of an ordinary short sword.`
+            ],
+            comment: `No stats are given directly in the book, only references, therefore no stats are listed for the book.`
+        },
+        AEG_SWORD_DRUSUS
+    ]
+})
+
 WEAPONS.Drusus[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     name: "Drusus",
     footnote_marker: "!",
@@ -3641,18 +3673,7 @@ WEAPONS.Drusus[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
 
     descriptions: [
         FIGHTERS_HANDBOOK_EXCLAMATION_ONE_HANDED_ONLY,
-        {
-            pages: [96, 98],
-            text: [
-                `**Drusus**`,
-                `The Drusus is a Gladius (short sword) of Exceptional quality (as per the types of weapon quality described in the *Character Creation* chapter of this rule book). It looks just like an ordinary gladius; only be testing the sharpness of the blade can someone tell the difference. The Drusus has been forged so that the metal is better-tempered and holds an edge better, and then sharpened until it has a razorlike edge.`,
-                `Because of this, it does +1 damage and confers a non-magical +1 to hit over the normal gladius. (This means the wielding character gets a +1 to hit when using the weapon, but the weapon does not give him the ability to hit monsters which require magical weapons to affect.)`,
-                `The Drusus also has a disadvantage. In order to keep its keen edge, it must be regularly sharpened with a lot more attention and time than an ordinary weapon requires. After any day in which the Drusus has been fought with (even one attack!), someone with either the Armorer or Weaponsmithing nonweapon proficiency, must sharpen the blade for half an hour... or, on the next day, it will act as an ordinary short sword (losing its to-hit and damage bonus) until it is so sharpened.`,
-                `Exposure to high heat (a smith's forge, dragon's breath, lava, etc.) will ruin the temper on a Drusus, turning it into an ordinary short sword and forever destroying its to-hit and damage bonus.`,
-                `The Drusus uses the same weapon proficiency as the short sword. If a character can use a short sword, he can use a Drusus with equal proficiency. Weapon specialization with one does transfer to the other.`,
-                `In cultures where there are gladiators, any weaponsmith with a weaponsmithing ability check of 14 or better can make a Drusus for the cost shown. These weapons are seldom exported, as local demand is high for the few made. A foreign weaponsmith could not make on merely if it were described to him; he would have to study with a local weaponsmith. Having done so, he could make the weapon.`
-            ]
-        }
+        AEG_SWORD_DRUSUS
     ]
 })
 
@@ -7679,7 +7700,8 @@ WEAPONS.Claymore[SOURCE.AEG.id] = new Weapon({
             pages: [99],
             text: [
                 `Claymores are greatswords of Scottish origin, used by Highlanders and Scottish mercenaries in Ireland. The sword was popular from the end of the 15th century to the early 17th century. The term *claymore* is from the Gaelic *claidheamohmor,* meaning *great sword.*`
-            ]
+            ],
+            attribute: [AEG_ATTRIBUTE.HISTORY]
         }
     ]
 })
@@ -7696,7 +7718,43 @@ WEAPONS.Cutlass[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Cutlass"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [99],
+            text: [
+                `**Cutlass**`,
+                `The cutlass is a sword with a single-edged, curved, broad blade attached to a basket hilt. The blade is short and heavy. The sword is favored among pirate crews and is easily found in port communities, but is rare inland. Cutlass users enjoy the same advantages is Parrying as broad sword users.`
+            ],
+            comment: `Parry advantage is +1 to Parry maneuvers.`
+        },
+        {
+            pages: [99],
+            text: [
+                `*“Cutlasses cause damage compared to short swords, but are slower and heavier. A broad sword is a better weapon, since it gives the same Parry benefits and causes more damage.”*`,
+                `*— First Mate Arlundar, of the galleon Angelwing*`
+            ]
+        }
+    ]
+})
+
+const AEG_GLADIUS_GENERAL = {
+    pages: [99,100],
+    text: [
+        `**Gladius**`,
+        `The gladius is the first refined version of the short sword. It has a double-edged blade and a strengthened tip. The grip is made of wood, bone, or ivory and is topped with a round pommel. The sword is carried on a warrior's right side, slung from a baldric passing over the left shoulder. In terms of damage and length, the gladius or drusus resembles the short sword.`,
+        `A drusus is a gladius of exceptional quality, and consequently has a series of special things associated with its care in order to maintain a sharp edge. The restrictions are listed in *The Complete Fighter's Handbook* (Equipment Chapter).`
+    ]
+}
+
+WEAPONS.Gladius[SOURCE.AEG.id] = new Weapon({
+    name: "Gladius",
+    pages: [],
+
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        AEG_GLADIUS_GENERAL
+    ]
 })
 
 WEAPONS.Drusus[SOURCE.AEG.id] = new Weapon({
@@ -7711,7 +7769,10 @@ WEAPONS.Drusus[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Drusus"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        AEG_GLADIUS_GENERAL
+    ]
 })
 
 WEAPONS.Falchion[SOURCE.AEG.id] = new Weapon({
@@ -7726,7 +7787,16 @@ WEAPONS.Falchion[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Falchion"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [99],
+            text: [
+                `**Falchion**`,
+                `The falchion is a sword with a single-edged heavy blade. The blade's back is usually straight, while the edge has a curve. The blade also broadens close to the tip, which gives the blade a cleaver-like appearance and increase the damage inflicted. The sword is heavy, which also contributes to a fearsome cutting blow.`
+            ]
+        }
+    ]
 })
 
 WEAPONS.Khopesh[SOURCE.AEG.id] = new Weapon({
