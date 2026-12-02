@@ -7910,6 +7910,36 @@ WEAPONS.Rapier[SOURCE.AEG.id] = new Weapon({
     ]
 })
 
+const AEG_SABRE_SCIMITAR_GENERAL = {
+    pages: [103],
+    text: [
+        `**Sabre/Scimitar**`,
+        `Alternatively spelled *saber*, this sword is a long, curved single-edged blade intended mostly for horsemen. It is a popular weapon for light cavalry. The sabre's hilt grants the user the Parry and punching bonuses of the rapier.`,
+        `Members of the foul race of yuan-ti often use scimitars.`
+    ],
+    comment: `Bonuses are: +1 to Parry maneuvers and punching with 1d3 temporary damage.`
+}
+
+const AEG_SABRE_SCIMITAR_INTERVIEW = {
+    pages: [103,104],
+    text: [
+        `*“Another curved, single-edged blade? Well, the sabre is a bit difference since it's meant to be a slashing weapon instead of a thruster like the rapier. Both swords cause the same amount of damage and are equally as fast*`,
+        `*“As for the scimitar, it is merely another form of sabre, but with heavier Oriental influences. It causes slightly better damage than the sabre, and is just a bit slower. Druids favor scimitars.”*`,
+        `*— Gwynne Arendahl, Fighter*`
+    ],
+    attribute: [AEG_ATTRIBUTE.INTERVIEW]
+}
+
+const AEG_SABRE_SCIMITAR_HISTORY = {
+    pages: [104],
+    text: [
+        `The sabre was initially developed in Central Asia, used by tribes that wandered the steppes. By the 9th century, the Slavs, who battled the Asians, had adopted the weapon. The term *sabre* is Slavic-Hungarian.`,
+        `Sabres were used extensively in central and eastern Europe and by the Turks.`,
+        `The Persian style of the sabre was discovered by Napoleon's troops. This version was known as the shamshir, which is commonly called the scimitar. This blade has greater curve to it and is tapered to an elongated, sharp point.`
+    ],
+    attribute: [AEG_ATTRIBUTE.HISTORY]
+}
+
 WEAPONS.Sabre[SOURCE.AEG.id] = new Weapon({
     name: "Sabre",
     sorting_group: "Sword",
@@ -7922,7 +7952,12 @@ WEAPONS.Sabre[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Sabre"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        AEG_SABRE_SCIMITAR_GENERAL,
+        AEG_SABRE_SCIMITAR_INTERVIEW,
+        AEG_SABRE_SCIMITAR_HISTORY
+    ]
 })
 
 WEAPONS.Scimitar[SOURCE.AEG.id] = new Weapon({
@@ -7937,7 +7972,12 @@ WEAPONS.Scimitar[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Scimitar"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        AEG_SABRE_SCIMITAR_GENERAL,
+        AEG_SABRE_SCIMITAR_INTERVIEW,
+        AEG_SABRE_SCIMITAR_HISTORY
+    ]
 })
 
 WEAPONS.Short_sword[SOURCE.AEG.id] = new Weapon({
@@ -7952,7 +7992,35 @@ WEAPONS.Short_sword[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Short sword"}),
     pages: [109],
 
-    descriptions: [],
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [104],
+            text: [
+                `**Short Sword**`,
+                `The short sword is the first type of sword to come into existence. In the simplest of terms, a short sword can be considered a dagger with a blade so long that it can no longer be called a dagger. The term *short sword* does not exist in sword classifications. However, it has come to be used to describe a double-edged blade about two feet in length. The sword tip is usually pointed, ideal for thrusting.`,
+                `Short swords are fitted with a handle that can accommodate only one hand.`
+            ]
+        },
+        {
+            pages: [104],
+            text: [
+                `*“The short sword is a good weapon for archers, crossbowmen, and other warriors whose primary weapon is not a sword, but who see the necessity for having an edged weapon that causes respectable damage. The small size and lightness of the sword makes it an ideal weapon to carry without the warrior worrying about getting encumbered with too much weight. Short swords are quick weapons, almost as fast as daggers, and causing more damage. A short sword with even a minor enchantment becomes an extremely valuable weapon.*`,
+                `*“Halflings, gnomes, and dwarves are known to favor short swords, since the weapon's length is compatible with their stature.*`,
+                `*“Elves are trained in use of the short sword. It is a common elven weapon for two reasons: the elves favor the swiftness and lightness of the weapon, and, since many elves are archers, the short sword becomes a good fallback weapon should the enemy close ranks into melee range.*`,
+                `*“The short sword is often seen on the belts of the average man, or at least the average man who can afford one and knows how to use it! It is a good weapon to have in a city, provided one follows any local rules for securing the weapon. A short sword enables a man to discreetly wear a sword in the city, not calling as much attention to himself as he would if he wore a bastard sword or two-handed sword strapped to his back!”*`,
+                `*— Cendril, Elf Warrior-Mage*`
+            ],
+            attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        },
+        {
+            pages: [104],
+            text: [
+                `The short sword is a descendant of the Roman gladius. In essence, it is a gladius made by improved metalworking techniques.`,
+                `The Germans developed the *baselard* short sword, common in the 16th century, while the Italians had the *cinquedea,* a short sword with a blade that was broader at the base. Both versions of the short sword were popular with civilians, not professional soldiers or knights.`
+            ]
+        }
+    ],
 
     comment: `Size M looks incorrect. Short swords are an offhand weapon.`
 })
