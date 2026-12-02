@@ -8037,7 +8037,38 @@ WEAPONS.Two_handed_sword[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Two-handed sword"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [104,105],
+            text: [
+                `**Two-Handed Sword**`,
+                `The two-handed sword is a derivative of the long sword. Weaponsmiths have always looked for ways to improve existing weapons. In an effort to improve the long sword, the blade was lengthened (having a longer reach than one's enemy is always preferable). Eventually, the handle had to be extended and two hands became necessary in order to properly swing the sword. The primary function of two-handed swords is cleaving mounted knights and breaking up pike formations.`,
+                `The blade on the two-handed sword is a long, double-edged blade. The blade point may be sharp or rounded. The hilt has straight or slightly curved quillons. The pommel may be faceted, triangular, or pear sharped, though whatever the shape, it tends to get larget toward the top, as a counterbalancing measure.`,
+                `As its name implies, this sword is a two-handed weapon and cannot be used in one hand, even if the wielder has high Strength. The weapon and its hilt are balanced for two-handed use. A fighter wielding a two-handed sword cannot use a shield.`,
+                `An average two-handed sword measures fixe to fix feet in length. It is a favored weapon among foot soldiers.`,
+                `The astral race known as the Githyanki favor two-handed swords. These weapons tend to be decorated with gems, beads, and precious metals.`
+            ]
+        },
+        {
+            pages: [105],
+            text: [
+                `*“This is the sort of weapon that makes a statement to all who see the wielder, and the statement is beware. The two-handed sword is correctly associated with lots of damage. In fact, wearing such a sword slung across your back may make the impression that the wielder is not so much interested in saving his own neck (since he cannot use a shield and is consequently easier to hit) as he is in relieving an enemy of his head.*`,
+                `*“This sword is slow and heavy, but then again, it needs to have great mass in order to cause the damage that it does. Warriors who carry a two-handed sword usually don't carry any other large or medium-sized weapon. At best, a dagger is carried as a backup weapon of desperation.*`,
+                `*Despite the impressive features of the two-handed sword, a bastard sword is a better weapon. First of all, the bastard sword gives the warrior the choice of using it one- or two-handed, thus enabling him to use a shield.*`,
+                `*“Furthermore, the bastard sword is faster. The two-hander does a bit more damage than the bastard sword wielded two-handed, but the difference is insignificant. Still, when it comes to hitting those extra large beasties such as dragons, a two-handed sword comes in mighty handy.”*`,
+                `*— Finnegan Bospur, Paladin*`
+            ],
+            attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        },
+        {
+            pages: [105],
+            text: [
+                `The two-handed sword was a weapon of 13th century Teutonic origin. It was extensively used by German and Italian foot soldiers from the mid-15th to the late 16th century. In later years, the two-handed sword became largely a ceremonial or processional weapon, usually heavily decorated.`
+            ],
+            attribute: [AEG_ATTRIBUTE.HISTORY]
+        }
+    ]
 })
 
 WEAPONS.Trident[SOURCE.AEG.id] = new Weapon({
@@ -8046,7 +8077,14 @@ WEAPONS.Trident[SOURCE.AEG.id] = new Weapon({
     pages: [109],
 
     descriptions: [
-
+        {
+            pages: [105],
+            text: [
+                `**Trident**`,
+                `A trident is a long pole measuring four to eight feet with a metal, triple-bladed fork on one end. It is not used as a weapon by professional armies, but has seen some limited use from peasant guerrillas. The trident is normally a tool used for fishing, with some limited uses as an agricultural or hunting tool. It is a two-handed weapon.`,
+                `Several aquatic races, such as locathah, mermen, sahuagin, and tritons, use tridents. They realize the versatility of the trident, since it is effective as both a fishing tool and a weapon.`
+            ]
+        }
     ]
 })
 WEAPONS.Trident.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
