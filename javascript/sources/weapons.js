@@ -7811,7 +7811,25 @@ WEAPONS.Khopesh[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Khopesh"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [100],
+            text: [
+                `**Khopesh**`,
+                `This Egyptian weapon has approximately six inches of handle and quillons. The blade extends straight out about eighteen inches from the handle, then curves into a slight sickle shape for another two feet. In effect, this only adds another eighteen inches to the overall length. The entire sword is usually made of bronze or iron.`
+            ]
+        },
+        {
+            pages: [100],
+            text: [
+                `*“The khopesh is a slow sword, heavy and unwieldy. Its damage is unremarkable as compared to other swords, especially when one realizes the drawbacks that must be suffered when wielding the khopesh. All in all, it is a primitive weapon of a culture that has not grasped the finer techniques in swordsmithing.*`,
+                `*“Still, the weapon resembles a sickle in some ways and is usable by druids. This gives these nature priests a chance to wield a sword, yet stay within their weapon restrictions.”*`,
+                `*— Eibhelin Hathleah, Warrior/Priestess*`
+            ],
+            attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        }
+    ]
 })
 
 WEAPONS.Long_sword[SOURCE.AEG.id] = new Weapon({
@@ -7826,7 +7844,36 @@ WEAPONS.Long_sword[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Long sword"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [100,101],
+            text: [
+                `**Long Sword**`,
+                `These swords are usually referred to as double-edged swords, war swords, or military swords. In many cases, the long sword has a single-edged blade. There is no single version of the long sword; the design and length vary from culture to culture, and may vary within the same culture depending on the era.`,
+                `Among the most common characteristics of all long swords is their length, which ranges from 35 inches to 47 inches. In the latter case, the blade is known to take up 40 inches of the total length.`,
+                `Most long swords have a double-edged blade and a sharp point at the tip. Despite the tip, the long sword is designed for slashing, not thrusting.`,
+                `Often, long swords have two grooves that run the length of the blade, one on each surface. These grooves are called fullers, and are meant to make the sword lighter and more flexible. If a sword did not have some elasticity, it would shatter wen it hit a target.`,
+                `The handles of all long swords fit only one human-sized hand. Most long swords have a small, oval, metal plate between the blade's base and the grip. This oval protects the grip from getting damaged against the metal in the mouth of the sheath. It also offers some modest protection to the hand. A second piece of metal, either oval or round, is fitted onto the pommel.`
+            ]
+        },
+        {
+            pages: [102],
+            text: [
+                `*“Ah, the long sword! A warrior's best friend! It is without a doubt the most common melee weapon among skilled adventurers, and rightly so. It inflicts a respectable amount of damage to both man-sized and large opponents, is fairly fast for its size, and is relative light.*`,
+                `*“Elves favor long swords, and most are trained from childhood in their use. One guess as to the reason for this is the fact that the sword is light and quick and can cause a lot of damage when in battle, much like the elves themselves. That's only a guess, of course, and the truth may never be known, at least if I have anything to say about it.”*`,
+                `*— Lord Noro Goldentree, High Elf*`
+            ],
+            attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        },
+        {
+            pages: [102],
+            text: [
+                `The classic long sword depicted in fantasy gets its design from the Gothic period. This is the longest variety of long sword, with a 40-inch blade.`
+            ],
+            attribute: [AEG_ATTRIBUTE.HISTORY]
+        }
+    ]
 })
 
 WEAPONS.Rapier[SOURCE.AEG.id] = new Weapon({
@@ -7841,7 +7888,26 @@ WEAPONS.Rapier[SOURCE.AEG.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Rapier"}),
     pages: [109],
 
-    descriptions: []
+    descriptions: [
+        AEG_SWORD_GENERAL,
+        {
+            pages: [102],
+            text: [
+                `**Rapier**`,
+                `The rapier is a light weapon with a straight, double-edged, pointed blade. It is designed to be a light, thrusting sword. The term *rapier* is often used to describe a civilian weapon, as opposed to the heavier and deadlier swords of soldiers and mercenaries. Rapiers are fashionable among nobles and gentlemen.`,
+                `As a new art of fighting evolved with emphasis on thrusting with the blade as opposed to slashing, a new weapon was required. This art is known as fencing, and it requires a rapier. As the sport grew in popularity, the rapier was required to be narrower and lighter. It became not a slashing weapon at all, but a weapon purely for thrusting.`,
+                `The early rapier handles have straight quillons (cross guards), side guards, and knuckle bows. The later versions have shell guards, similar to the basket hilts of the broad sword and cutlass. As a result, the rapier wielder enjoys the same Parry and punching bonuses outlined earlier.`,
+            ],
+            comment: `Bonuses are: +1 to Parry maneuvers and punching with 1d3 temporary damage.`
+        },
+        {
+            pages: [103],
+            text: [
+                `*“The rapier isn't as fast as the short sword, but it does a slight bit more damage. The rapier is a good dueling weapon, and is popular with rich young nobles and swashbucklers.”*`,
+                `*— Rollo, Aspiring Swashbuckler*`
+            ]
+        }
+    ]
 })
 
 WEAPONS.Sabre[SOURCE.AEG.id] = new Weapon({
