@@ -7547,6 +7547,13 @@ WEAPONS.Quarterstaff[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        {
+            pages: [91],
+            image: 'aeg_quarterstaff.png'
+        }
     ]
 })
 
@@ -7579,6 +7586,13 @@ WEAPONS.Sap[SOURCE.AEG.id] = new Weapon({
                 `*— Kyrian Darkstar, the Infiltrator*`
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        }
+    ],
+
+    images: [
+        {
+            pages: [92],
+            image: 'aeg_sap.png'
         }
     ]
 })
@@ -7626,6 +7640,13 @@ WEAPONS.Scourge[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        {
+            pages: [93],
+            image: 'aeg_scourge.png'
+        }
     ]
 })
 
@@ -7649,6 +7670,13 @@ WEAPONS.Sickle[SOURCE.AEG.id] = new Weapon({
                 `Druids favor the sickle due to its strong association with agriculture. Golden sickles are used to harvest mistletoe as components for druid spells.`,
                 `As weapon, the sickle is as effective as a dagger, but is slower overall.`
             ]
+        }
+    ],
+
+    images: [
+        {
+            pages: [92],
+            image: 'aeg_sickle.png'
         }
     ]
 })
@@ -7687,6 +7715,13 @@ WEAPONS.Sling[SOURCE.AEG.id] = new Weapon({
             text: [
                 `Slings were heavily used by the peoples living around the Mediterranean basin. The Romans did not assign slings to their soldiers, but allowed their auxiliary troops to use them. The sling was used during the Middle Ages, and slingers are depicted on the Bayeux Tapestry, not as soldiers, but as hunters.`
             ]
+        }
+    ],
+
+    images: [
+        {
+            pages: [94],
+            image: 'aeg_sling.png'
         }
     ]
 })
@@ -7736,6 +7771,11 @@ const AEG_SPEAR_HISTORY = {
     ]
 }
 
+const AEG_IMAGE_SPEARS = {
+    pages: [95],
+    image: 'aeg_spears.png'
+}
+
 WEAPONS.Spear[SOURCE.AEG.id] = new Weapon({
     name: "Spear",
     proficiencies: new Proficiencies({single: "Spear"}),
@@ -7744,6 +7784,10 @@ WEAPONS.Spear[SOURCE.AEG.id] = new Weapon({
     descriptions: [
         AEG_SPEAR_GENERAL,
         AEG_SPEAR_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_SPEARS
     ]
 })
 WEAPONS.Spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
@@ -7788,6 +7832,10 @@ WEAPONS.Long_spear[SOURCE.AEG.id] = new Weapon({
             comment: `Interesting that the Spear description says that spears longer than 10 feet cannot be used one-handed, and here is a Long Spear being 12 to 13 feet, having statistics for being used one-handed.`
         },
         AEG_SPEAR_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_SPEARS
     ]
 })
 WEAPONS.Long_spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
@@ -7824,6 +7872,10 @@ WEAPONS.Spear_stone[SOURCE.AEG.id] = new Weapon({
     descriptions: [
         AEG_SPEAR_GENERAL,
         AEG_SPEAR_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_SPEARS
     ]
 })
 WEAPONS.Spear_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
