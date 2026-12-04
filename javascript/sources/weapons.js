@@ -6260,6 +6260,13 @@ WEAPONS.Knife[SOURCE.AEG.id] = new Weapon({
         AEG_KNIFE_GENERAL,
         AEG_KNIFE_INTERVIEW,
         AEG_KNIFE_HISTORY
+    ],
+
+    images: [
+        {
+            pages: [74],
+            image: 'aeg_knives.png'
+        }
     ]
 })
 
@@ -6340,6 +6347,11 @@ const AEG_LANCE_HISTORY = {
     attribute: [AEG_ATTRIBUTE.HISTORY]
 }
 
+const AEG_IMAGE_LANCES = {
+    pages: [75],
+    image: 'aeg_lances.png'
+}
+
 WEAPONS.Heavy_horse_lance[SOURCE.AEG.id] = new Weapon({
     name: "Heavy horse lance",
     footnote_marker: "@",
@@ -6358,6 +6370,10 @@ WEAPONS.Heavy_horse_lance[SOURCE.AEG.id] = new Weapon({
         AEG_LANCE_GENERAL,
         AEG_LANCE_INTERVIEW,
         AEG_LANCE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_LANCES
     ]
 })
 
@@ -6386,6 +6402,10 @@ WEAPONS.Jousting_lance[SOURCE.AEG.id] = new Weapon({
         },
         AEG_LANCE_INTERVIEW,
         AEG_LANCE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_LANCES
     ]
 })
 
@@ -6407,6 +6427,10 @@ WEAPONS.Light_horse_lance[SOURCE.AEG.id] = new Weapon({
         AEG_LANCE_GENERAL,
         AEG_LANCE_INTERVIEW,
         AEG_LANCE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_LANCES
     ]
 })
 
@@ -6428,6 +6452,10 @@ WEAPONS.Medium_horse_lance[SOURCE.AEG.id] = new Weapon({
         AEG_LANCE_GENERAL,
         AEG_LANCE_INTERVIEW,
         AEG_LANCE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_LANCES
     ]
 })
 
