@@ -5983,6 +5983,11 @@ const AEG_GAFF_HOOK_INTERVIEW = {
     attribute: [AEG_ATTRIBUTE.INTERVIEW]
 }
 
+const AEG_IMAGE_GAFF = {
+    pages: [70],
+    image: 'aeg_gaff.png'
+}
+
 WEAPONS.Gaff_hook_attached[SOURCE.AEG.id] = new Weapon({
     name: "Attached",
     sorting_group: "Gaff/Hook",
@@ -5998,6 +6003,10 @@ WEAPONS.Gaff_hook_attached[SOURCE.AEG.id] = new Weapon({
     descriptions: [
         AEG_GAFF_HOOK_GENERAL,
         AEG_GAFF_HOOK_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_GAFF
     ]
 })
 
@@ -6016,6 +6025,10 @@ WEAPONS.Gaff_hook_held[SOURCE.AEG.id] = new Weapon({
     descriptions: [
         AEG_GAFF_HOOK_GENERAL,
         AEG_GAFF_HOOK_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_GAFF
     ]
 })
 
