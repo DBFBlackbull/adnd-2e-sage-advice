@@ -6062,6 +6062,13 @@ WEAPONS.Hand_axe[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        {
+            pages: [70],
+            image: 'aeg_hand_axe.png'
+        }
     ]
 })
 
@@ -6084,6 +6091,13 @@ WEAPONS.Harpoon[SOURCE.AEG.id] = new Weapon({
                 `Harpoons may be used one- or two-handed, and there is no change in speed factor for using it one way or the other. This is a definite advantage. On the other hand, the harpoon has a poor throwing range, and damage potential is less when it is used one-handed, much like a bastard sword. The harpoon is a common weapon in coastal areas, but its primary function is not as a weapon against an intelligent opponent.`,
                 `Adventurers on ships may experiment with fitting harpoons onto ballista launchers, if the DM permits. This may be especially handy if the PCs are hunting some sea creature that they must haul back to port.`
             ]
+        }
+    ],
+
+    images: [
+        {
+            pages: [71],
+            image: 'aeg_harpoon.png'
         }
     ]
 })
@@ -6120,6 +6134,11 @@ const AEG_JAVELIN = {
     ]
 }
 
+const AEG_IMAGE_JAVELINS = {
+    pages: [72],
+    image: 'aeg_javelins.png'
+}
+
 WEAPONS.Javelin[SOURCE.AEG.id] = new Weapon({
     name: "Javelin",
     proficiencies: new Proficiencies({single: "Javelin"}),
@@ -6127,6 +6146,10 @@ WEAPONS.Javelin[SOURCE.AEG.id] = new Weapon({
 
     descriptions: [
         AEG_JAVELIN
+    ],
+
+    images: [
+        AEG_IMAGE_JAVELINS
     ],
 
     comment: `Size L looks like a typo as a weapon intended to be thrown should generally be size M (a one-handed weapon).`
@@ -6159,7 +6182,11 @@ WEAPONS.Javelin_stone[SOURCE.AEG.id] = new Weapon({
 
     descriptions: [
         AEG_JAVELIN
-    ]
+    ],
+
+    images: [
+        AEG_IMAGE_JAVELINS
+    ],
 })
 WEAPONS.Javelin_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
