@@ -6606,6 +6606,13 @@ WEAPONS.Main_gauche[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        {
+            pages: [78],
+            image: 'aeg_main_gauche.png'
+        }
     ]
 })
 
@@ -6639,6 +6646,13 @@ WEAPONS.Mancatcher[SOURCE.AEG.id] = new Weapon({
                 `*— Troxel the Inpredictable*`
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        }
+    ],
+
+    images: [
+        {
+            pages: [79],
+            image: 'aeg_mancatcher.png'
         }
     ]
 })
@@ -6682,6 +6696,13 @@ WEAPONS.Morning_star[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        {
+            pages: [80],
+            image: 'aeg_morning_stars.png'
+        }
     ]
 })
 
@@ -6717,6 +6738,13 @@ WEAPONS.Net[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        {
+            pages: [81],
+            image: 'aeg_nets.png'
+        }
     ]
 })
 
@@ -6739,6 +6767,11 @@ const AEG_PICK_INTERVIEW = {
     attribute: [AEG_ATTRIBUTE.INTERVIEW]
 }
 
+const AEG_IMAGE_MILITARY_PICK = {
+    pages: [82],
+    image: 'aeg_military_pick.png'
+}
+
 WEAPONS.Footmans_pick[SOURCE.AEG.id] = new Weapon({
     name: "Footman's Pick",
     pages: [],
@@ -6753,6 +6786,10 @@ WEAPONS.Footmans_pick[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_PICK_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_MILITARY_PICK
     ]
 })
 
@@ -6770,6 +6807,10 @@ WEAPONS.Horsemans_pick[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_PICK_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_MILITARY_PICK
     ]
 })
 
