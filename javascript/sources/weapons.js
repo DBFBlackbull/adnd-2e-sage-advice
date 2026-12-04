@@ -5708,6 +5708,11 @@ const AEG_DAGGER_INTERVIEW = {
     attribute: [AEG_ATTRIBUTE.INTERVIEW]
 }
 
+const AEG_IMAGE_DAGGERS = {
+    pages: [67],
+    image: 'aeg_dagger_parrying.png'
+}
+
 WEAPONS.Dagger[SOURCE.AEG.id] = new Weapon({
     name: "Dagger or dirk",
     cost: new Cost(2, CURRENCY.GP),
@@ -5737,6 +5742,10 @@ WEAPONS.Dagger[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_DAGGER_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_DAGGERS
     ]
 })
 
@@ -5756,6 +5765,10 @@ WEAPONS.Dagger_bone[SOURCE.AEG.id] = new Weapon({
         AEG_DAGGER_GENERAL,
         AEG_DAGGER_HISTORY,
         AEG_DAGGER_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_DAGGERS
     ]
 })
 
@@ -5785,6 +5798,10 @@ WEAPONS.Dagger_parrying[SOURCE.AEG.id] = new Weapon({
             ],
             comment: `The Parrying dagger has all these descriptions for parrying or weapon breaking, but has no mechanics described for how this is resolved. Unlike the Main-gauche, which is described to give +1 to certain maneuvers.`
         }
+    ],
+
+    images: [
+        AEG_IMAGE_DAGGERS
     ]
 })
 
@@ -5804,6 +5821,10 @@ WEAPONS.Dagger_stone[SOURCE.AEG.id] = new Weapon({
         AEG_DAGGER_GENERAL,
         AEG_DAGGER_HISTORY,
         AEG_DAGGER_INTERVIEW
+    ],
+
+    images: [
+        AEG_IMAGE_DAGGERS
     ]
 })
 
