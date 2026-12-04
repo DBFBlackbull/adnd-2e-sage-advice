@@ -4885,6 +4885,13 @@ WEAPONS.Arquebus[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        {
+            pages: [54],
+            image: 'aeg_arquebuses.png'
+        },
     ]
 })
 
@@ -4933,6 +4940,13 @@ WEAPONS.Battle_axe[SOURCE.AEG.id] = new Weapon({
                 `The dwarven battle axe design is based on actual design by the Swiss, who called their version the mordaxt.`
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
+        }
+    ],
+
+    images: [
+        {
+            pages: [55],
+            image: 'aeg_battle_axes.png'
         }
     ]
 })
@@ -5003,6 +5017,13 @@ WEAPONS.Blowgun[SOURCE.AEG.id] = new Weapon({
             text: [
                 `**Blowgun Pellets:** Most blowgun pellets are of hardened clay, and are used for hunting. A solid hit from a pellet can stun a small bird.`
             ]
+        }
+    ],
+
+    images: [
+        {
+            pages: [56],
+            image: 'aeg_blowgun.png'
         }
     ]
 })
@@ -5075,6 +5096,13 @@ WEAPONS.Bolas[SOURCE.AEG.id] = new Weapon({
                 `*— Brakhan, Bounty Hunter*`
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        }
+    ],
+
+    images: [
+        {
+            pages: [58],
+            image: 'aeg_bolas.png'
         }
     ]
 })
@@ -5167,6 +5195,16 @@ const AEG_ARROW_INCENDIARY = {
         `An incendiary arrow is any arrow type (except bone or stone) with a wad of hemp soaked in a bituminous substance (such as tar) placed just beneath the head. The hemp is lit before the arrow is fired.`,
         `In addition to its normal damage, the arrow causes one additional hit point of fire damage on the round of impact unless the target makes a saving throw vs. death magic. At the DM's option, flaming arrows may ignite combustible materials contacting it.`
     ]
+}
+
+const AEG_IMAGE_BOWS = {
+    pages: [60],
+    image: 'aeg_bows.png'
+}
+
+const AEG_IMAGE_ARROW = {
+    pages: [61],
+    image: 'aeg_arrow.png'
 }
 
 WEAPONS.Composite_long_bow[SOURCE.AEG.id] = new Weapon({
