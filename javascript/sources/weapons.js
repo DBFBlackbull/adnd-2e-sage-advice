@@ -8583,6 +8583,13 @@ WEAPONS.Trident[SOURCE.AEG.id] = new Weapon({
                 `Several aquatic races, such as locathah, mermen, sahuagin, and tritons, use tridents. They realize the versatility of the trident, since it is effective as both a fishing tool and a weapon.`
             ]
         }
+    ],
+
+    images: [
+        {
+            pages: [105],
+            image: 'aeg_trident.png'
+        }
     ]
 })
 WEAPONS.Trident.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
@@ -8636,6 +8643,13 @@ WEAPONS.Warhammer[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        {
+            pages: [106],
+            image: 'aeg_war_hammer.png'
+        }
     ]
 })
 
@@ -8671,6 +8685,13 @@ WEAPONS.Whip[SOURCE.AEG.id] = new Weapon({
                 `*“A whip is great for a fighter who wants to disarm an opponent, snare a victim, or even wrap the whip around a beam and use it to swing over a chasm.”*`,
                 `*— Gorin Grimblade, Veteran Warrior*`
             ]
+        }
+    ],
+
+    images: [
+        {
+            pages: [107],
+            image: 'aeg_whip.png'
         }
     ]
 })
