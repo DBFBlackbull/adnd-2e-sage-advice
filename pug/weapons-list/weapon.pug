@@ -52,6 +52,7 @@ body
                         - let ammo = ammoType[book.id]
                         if ammo
                             +weaponRow(ammo, book, color, indents)
+    //-Handle descriptions
     - let usedEntries = {}
     each book in bookPriority
         - let weapon = weaponObj[book.id]
@@ -72,11 +73,31 @@ body
                         +descriptionEntries(ammo.descriptions, book, usedEntries)
                     if ammo.comment
                         +comments(ammo, book, usedEntries)
+    //-Handle images
     each book in bookPriority
+        - let images = []
         - let weapon = weaponObj[book.id]
         if weapon && weapon.images
             each imgObj in weapon.images
-                p
-                    span(class="title") #{book.title} p. #{imgObj.pages.join(', ')}
-                    br
-                    img(src="../../img/weapons/"+imgObj.image)
+                if usedEntries[imgObj.image]
+                    - continue
+                - usedEntries[imgObj.image] = true
+                - images.push(imgObj)
+        if weaponObj.ammunition
+            each ammoType in weaponObj.ammunition
+                - let ammo = ammoType[book.id]
+                if ammo && ammo.images
+                    each imgObj in ammo.images
+                        if usedEntries[imgObj.image]
+                            - continue
+                        - usedEntries[imgObj.image] = true
+                        - images.push(imgObj)
+        if images.length > 0
+            p
+                each imgObj in images
+                    figure
+                        figcaption(class="title") #{book.title} p. #{imgObj.pages.join(', ')}
+                        img(src="../../img/weapons/" + imgObj.image)
+                    //-span(class="title") #{book.title} p. #{imgObj.pages.join(', ')}
+                    //-br
+                    //-img(src="../../img/weapons/" + imgObj.image)

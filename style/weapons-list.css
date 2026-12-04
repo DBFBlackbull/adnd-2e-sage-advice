@@ -35,3 +35,9 @@ th {
 .center {
     text-align: center;
 }
+
+figure {
+    margin: 0;
+    margin-inline-end: 40px;
+    display: inline-grid;
+}

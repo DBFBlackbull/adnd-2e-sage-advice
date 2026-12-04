@@ -5224,6 +5224,10 @@ WEAPONS.Composite_long_bow[SOURCE.AEG.id] = new Weapon({
         AEG_BOW_STRENGTH_BONUS,
         AEG_BOW_INTERVIEW,
         AEG_BOW_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_BOWS
     ]
 })
 
@@ -5244,6 +5248,10 @@ WEAPONS.Composite_short_bow[SOURCE.AEG.id] = new Weapon({
         AEG_BOW_STRENGTH_BONUS,
         AEG_BOW_INTERVIEW,
         AEG_BOW_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_BOWS
     ]
 })
 
@@ -5263,6 +5271,10 @@ WEAPONS.Long_bow[SOURCE.AEG.id] = new Weapon({
         AEG_BOW_STRENGTH_BONUS,
         AEG_BOW_INTERVIEW,
         AEG_BOW_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_BOWS
     ]
 })
 
@@ -5282,6 +5294,10 @@ WEAPONS.Short_bow[SOURCE.AEG.id] = new Weapon({
         AEG_BOW_STRENGTH_BONUS,
         AEG_BOW_INTERVIEW,
         AEG_BOW_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_BOWS
     ]
 })
 
@@ -5307,6 +5323,10 @@ WEAPONS.Short_bow.ammunition.Flight_arrow[SOURCE.AEG.id] =
                         ]
                     },
                     AEG_ARROW_INCENDIARY
+                ],
+
+                images: [
+                    AEG_IMAGE_ARROW
                 ]
             })
 WEAPONS.Short_bow.ammunition.Flight_arrow_stone[SOURCE.AEG.id] =
@@ -5330,6 +5350,10 @@ WEAPONS.Short_bow.ammunition.Flight_arrow_stone[SOURCE.AEG.id] =
                             `Stone arrow are considered flight arrows for game purposes, except that the stone arrowheads cause less damage and have a tendency to shatter if they impact armor or similarly hard surfaces. If a stone arrow hits any object made of metal, stone, or harder substance, it has a 20% chance of surviving the hit without damage to the arrow. If a die roll does not indicate success, the arrow is still allowed a saving throw vs. crushing blow with a +4 bonus using the figures for Rock Crystal. Failure indicates that the arrow shatters.`
                         ]
                     },
+                ],
+
+                images: [
+                    AEG_IMAGE_ARROW
                 ]
             })
 WEAPONS.Long_bow.ammunition.Sheaf_arrow[SOURCE.AEG.id] =
@@ -5352,6 +5376,10 @@ WEAPONS.Long_bow.ammunition.Sheaf_arrow[SOURCE.AEG.id] =
                 ]
             },
             AEG_ARROW_INCENDIARY
+        ],
+
+        images: [
+            AEG_IMAGE_ARROW
         ]
     })
 
