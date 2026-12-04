@@ -6522,6 +6522,11 @@ const AEG_MACE_HISTORY = {
     attribute: [AEG_ATTRIBUTE.HISTORY]
 }
 
+const AEG_IMAGE_MACES = {
+    pages: [77],
+    image: 'aeg_maces.png'
+}
+
 WEAPONS.Footmans_mace[SOURCE.AEG.id] = new Weapon({
     name: "Footman's Mace",
     pages: [],
@@ -6540,6 +6545,10 @@ WEAPONS.Footmans_mace[SOURCE.AEG.id] = new Weapon({
         },
         AEG_MACE_INTERVIEW,
         AEG_MACE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_MACES
     ]
 })
 
@@ -6559,6 +6568,10 @@ WEAPONS.Horsemans_mace[SOURCE.AEG.id] = new Weapon({
         },
         AEG_MACE_INTERVIEW,
         AEG_MACE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_MACES
     ]
 })
 
