@@ -5861,6 +5861,13 @@ WEAPONS.Dart[SOURCE.AEG.id] = new Weapon({
             attribute: [AEG_ATTRIBUTE.INTERVIEW],
             comment: `Using multiple attacks to ruin spellcasting strongly depends on the rules used. The PHB p. 126-127 stats that *"true multiple attacks—using the same weapon more than once—... Everyone involved in the combat completes one action before the second (or subsequent) attack rolls are made."*. This procedure completely negates the described usefulness of multiple attacks with darts, unless the spell in question takes a full round to cast, in which case it only finished at the end of the round.`
         }
+    ],
+
+    images: [
+        {
+            pages: [68],
+            image: 'aeg_darts.png'
+        }
     ]
 })
 
@@ -5894,6 +5901,11 @@ const AEG_FLAIL_HISTORY= {
     attribute: [AEG_ATTRIBUTE.HISTORY]
 }
 
+const AEG_IMAGE_FLAILS = {
+    pages: [69],
+    image: 'aeg_flails.png'
+}
+
 WEAPONS.Footmans_flail[SOURCE.AEG.id] = new Weapon({
     name: "Flail, Footman's",
     cost: new Cost(15, CURRENCY.GP),
@@ -5916,6 +5928,10 @@ WEAPONS.Footmans_flail[SOURCE.AEG.id] = new Weapon({
         },
         AEG_FLAIL_INTERVIEW,
         AEG_FLAIL_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_FLAILS
     ]
 })
 
@@ -5941,6 +5957,10 @@ WEAPONS.Horsemans_flail[SOURCE.AEG.id] = new Weapon({
         },
         AEG_FLAIL_INTERVIEW,
         AEG_FLAIL_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_FLAILS
     ]
 })
 
