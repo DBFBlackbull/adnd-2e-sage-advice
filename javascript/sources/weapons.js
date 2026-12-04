@@ -6855,6 +6855,21 @@ const AEG_POLEARM_INTERVIEW_2 = {
     attribute: [AEG_ATTRIBUTE.INTERVIEW]
 }
 
+const AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD = {
+    pages: [87],
+    image: 'aeg_polearms_awl_bardiche_bec_bill_fauchard.png'
+}
+
+const AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD = {
+    pages: [88],
+    image: 'aeg_polearms_glaive_guisarme_halberd_hook_fauchard.png'
+}
+
+const AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE = {
+    pages: [89],
+    image: 'aeg_polearms_lucerne_partisan_military_fork_ranseur_spetum_voulge.png'
+}
+
 WEAPONS.Awl_pike[SOURCE.AEG.id] = new Weapon({
     name: "Awl pike",
     footnote_marker: "#",
@@ -6887,6 +6902,10 @@ WEAPONS.Awl_pike[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
 
@@ -6922,6 +6941,10 @@ WEAPONS.Bardiche[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
 
@@ -6955,6 +6978,10 @@ WEAPONS.Bec_de_corbin[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
 
@@ -6988,6 +7015,10 @@ WEAPONS.Bill_guisarme[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
 
@@ -7016,6 +7047,10 @@ WEAPONS.Fauchard[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_POLEARM_INTERVIEW_2,
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
 
@@ -7042,6 +7077,10 @@ WEAPONS.Fauchard_fork[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_POLEARM_INTERVIEW_2,
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
 
@@ -7078,6 +7117,10 @@ WEAPONS.Glaive[SOURCE.AEG.id] = new Weapon({
         },
         AEG_POLEARM_INTERVIEW_2,
         AEG_POLEARM_GLAIVE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
 
@@ -7106,6 +7149,10 @@ WEAPONS.Glaive_guisarme[SOURCE.AEG.id] = new Weapon({
         },
         AEG_POLEARM_INTERVIEW_2,
         AEG_POLEARM_GLAIVE_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
 
@@ -7141,6 +7188,10 @@ WEAPONS.Guisarme[SOURCE.AEG.id] = new Weapon({
         },
         AEG_POLEARM_INTERVIEW_2,
         AEG_POLEARM_GUISARME_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
 
@@ -7168,6 +7219,10 @@ WEAPONS.Guisarme_voulge[SOURCE.AEG.id] = new Weapon({
         },
         AEG_POLEARM_INTERVIEW_2,
         AEG_POLEARM_GUISARME_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
 
@@ -7204,6 +7259,10 @@ WEAPONS.Halberd[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
 
@@ -7230,6 +7289,10 @@ WEAPONS.Hook_fauchard[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_POLEARM_INTERVIEW_2,
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
 
@@ -7265,6 +7328,10 @@ WEAPONS.Lucern_hammer[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
 
@@ -7301,6 +7368,10 @@ WEAPONS.Military_fork[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
 
@@ -7337,6 +7408,10 @@ WEAPONS.Partisan[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
 
@@ -7366,6 +7441,10 @@ WEAPONS.Ranseur[SOURCE.AEG.id] = new Weapon({
             comment: `Actual rules for a description!`
         },
         AEG_POLEARM_INTERVIEW_2,
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
 
@@ -7394,6 +7473,10 @@ WEAPONS.Spetum[SOURCE.AEG.id] = new Weapon({
             ]
         },
         AEG_POLEARM_INTERVIEW_2,
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
 
@@ -7429,6 +7512,10 @@ WEAPONS.Voulge[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
 
