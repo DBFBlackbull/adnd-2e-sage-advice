@@ -5404,6 +5404,13 @@ WEAPONS.Caltrop[SOURCE.AEG.id] = new Weapon({
                 `Characters moving at less than one-third their normal movement rate through an area of caltrops need not make a saving throw. They are moving slowly enough to avoid the caltrops (although they must be able to see the terrain in order to do so).`
             ]
         }
+    ],
+
+    images: [
+        {
+            pages: [62],
+            image: 'aeg_caltrops.png'
+        }
     ]
 })
 
@@ -5540,6 +5547,16 @@ const AEG_CROSSBOW_HISTORY = {
     attribute: [AEG_ATTRIBUTE.HISTORY]
 }
 
+const AEG_IMAGE_CROSSBOWS = {
+    pages: [63],
+    image: 'aeg_crossbows.png'
+}
+
+const AEG_IMAGE_QUARRELS = {
+    pages: [65],
+    image: 'aeg_quarrels.png'
+}
+
 WEAPONS.Hand_crossbow[SOURCE.AEG.id] = new Weapon({
     name: "Hand crossbow",
     sorting_group: "Crossbow",
@@ -5560,7 +5577,7 @@ WEAPONS.Hand_crossbow[SOURCE.AEG.id] = new Weapon({
         },
         AEG_CROSSBOW_INTERVIEW,
         AEG_CROSSBOW_HISTORY
-    ]
+    ],
 })
 WEAPONS.Hand_crossbow.ammunition.Hand_quarrel[SOURCE.AEG.id] = new Ammunition({
     name: "Hand quarrel",
@@ -5573,6 +5590,10 @@ WEAPONS.Hand_crossbow.ammunition.Hand_quarrel[SOURCE.AEG.id] = new Ammunition({
 
     descriptions: [
         AEG_CROSSBOW_QUARRELS
+    ],
+
+    images: [
+        AEG_IMAGE_QUARRELS
     ]
 })
 
@@ -5590,6 +5611,10 @@ WEAPONS.Heavy_crossbow[SOURCE.AEG.id] = new Weapon({
         AEG_CROSSBOW_LIGHT_HEAVY,
         AEG_CROSSBOW_INTERVIEW,
         AEG_CROSSBOW_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_CROSSBOWS
     ]
 })
 WEAPONS.Heavy_crossbow.ammunition.Heavy_quarrel[SOURCE.AEG.id] = new Ammunition({
@@ -5603,6 +5628,10 @@ WEAPONS.Heavy_crossbow.ammunition.Heavy_quarrel[SOURCE.AEG.id] = new Ammunition(
 
     descriptions: [
         AEG_CROSSBOW_QUARRELS
+    ],
+
+    images: [
+        AEG_IMAGE_QUARRELS
     ]
 })
 
@@ -5622,6 +5651,10 @@ WEAPONS.Light_crossbow[SOURCE.AEG.id] = new Weapon({
         AEG_CROSSBOW_HISTORY
     ],
 
+    images: [
+        AEG_IMAGE_CROSSBOWS
+    ],
+
     comment: `Size of Light Crossbow and Light quarrel looks to be swapped.`
 })
 WEAPONS.Light_crossbow.ammunition.Light_quarrel[SOURCE.AEG.id] = new Ammunition({
@@ -5635,6 +5668,10 @@ WEAPONS.Light_crossbow.ammunition.Light_quarrel[SOURCE.AEG.id] = new Ammunition(
 
     descriptions: [
         AEG_CROSSBOW_QUARRELS
+    ],
+
+    images: [
+        AEG_IMAGE_QUARRELS
     ]
 })
 
