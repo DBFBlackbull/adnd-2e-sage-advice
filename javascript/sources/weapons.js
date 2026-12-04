@@ -7930,6 +7930,13 @@ WEAPONS.Staff_sling[SOURCE.AEG.id] = new Weapon({
                 `*— Severian, Master Swordsman*`
             ]
         }
+    ],
+
+    images: [
+        {
+            pages: [96],
+            image: 'aeg_staff_sling.png'
+        }
     ]
 })
 WEAPONS.Staff_sling.ammunition.Stinkpot[SOURCE.AEG.id] = new Ammunition({
@@ -7964,6 +7971,13 @@ WEAPONS.Stiletto[SOURCE.AEG.id] = new Weapon({
                 `Stilettos are narrow enough to be concealed in sword canes or even in the handle of a large sword, usch as the long, bastard, or twohanded swords.`
             ]
         }
+    ],
+
+    images: [
+        {
+            pages: [97],
+            image: 'aeg_stiletto.png'
+        }
     ]
 })
 
@@ -7997,6 +8011,21 @@ const AEG_SWORD_GENERAL = {
     attribute: [AEG_ATTRIBUTE.HISTORY]
 }
 
+const AEG_IMAGE_SWORDS_BROAD_BASTARD_CLAYMORE = {
+    pages: [99],
+    image: 'aeg_swords_broad_bastad_claymore.png'
+}
+
+const AEG_IMAGE_SWORDS_CUTLASS_FALCHION_GLADIUS = {
+    pages: [100],
+    image: 'aeg_swords_cutlass_falchion_gladius.png'
+}
+
+const AEG_IMAGE_SWORDS_RAPIER_SABRE = {
+    pages: [102],
+    image: 'aeg_swords_rapier_sabre.png'
+}
+
 WEAPONS.Bastard_sword[SOURCE.AEG.id] = new Weapon({
     name: "Bastard sword",
     sorting_group: "Sword",
@@ -8023,6 +8052,10 @@ WEAPONS.Bastard_sword[SOURCE.AEG.id] = new Weapon({
             comment: `A long sword deals 1d8/1d12. A bastard sword one-handed deals 1d8/1d12. Bastard sword deals the same damage, nor less.`,
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_BROAD_BASTARD_CLAYMORE
     ]
 })
 WEAPONS.Bastard_sword.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
@@ -8075,6 +8108,10 @@ WEAPONS.Broad_sword[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_BROAD_BASTARD_CLAYMORE
     ]
 })
 
@@ -8108,6 +8145,10 @@ WEAPONS.Claymore[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_BROAD_BASTARD_CLAYMORE
     ]
 })
 
@@ -8140,6 +8181,10 @@ WEAPONS.Cutlass[SOURCE.AEG.id] = new Weapon({
                 `*— First Mate Arlundar, of the galleon Angelwing*`
             ]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_CUTLASS_FALCHION_GLADIUS
     ]
 })
 
@@ -8159,6 +8204,10 @@ WEAPONS.Gladius[SOURCE.AEG.id] = new Weapon({
     descriptions: [
         AEG_SWORD_GENERAL,
         AEG_GLADIUS_GENERAL
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_CUTLASS_FALCHION_GLADIUS
     ]
 })
 
@@ -8177,6 +8226,10 @@ WEAPONS.Drusus[SOURCE.AEG.id] = new Weapon({
     descriptions: [
         AEG_SWORD_GENERAL,
         AEG_GLADIUS_GENERAL
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_CUTLASS_FALCHION_GLADIUS
     ]
 })
 
@@ -8201,6 +8254,10 @@ WEAPONS.Falchion[SOURCE.AEG.id] = new Weapon({
                 `The falchion is a sword with a single-edged heavy blade. The blade's back is usually straight, while the edge has a curve. The blade also broadens close to the tip, which gives the blade a cleaver-like appearance and increase the damage inflicted. The sword is heavy, which also contributes to a fearsome cutting blow.`
             ]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_CUTLASS_FALCHION_GLADIUS
     ]
 })
 
@@ -8233,6 +8290,13 @@ WEAPONS.Khopesh[SOURCE.AEG.id] = new Weapon({
                 `*— Eibhelin Hathleah, Warrior/Priestess*`
             ],
             attribute: [AEG_ATTRIBUTE.INTERVIEW]
+        }
+    ],
+
+    images: [
+        {
+            pages: [101],
+            image: 'aeg_swords_khopesh.png'
         }
     ]
 })
@@ -8278,6 +8342,13 @@ WEAPONS.Long_sword[SOURCE.AEG.id] = new Weapon({
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
         }
+    ],
+
+    images: [
+        {
+            pages: [101],
+            image: 'aeg_swords_long.png'
+        }
     ]
 })
 
@@ -8312,6 +8383,10 @@ WEAPONS.Rapier[SOURCE.AEG.id] = new Weapon({
                 `*— Rollo, Aspiring Swashbuckler*`
             ]
         }
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_RAPIER_SABRE
     ]
 })
 
@@ -8362,6 +8437,10 @@ WEAPONS.Sabre[SOURCE.AEG.id] = new Weapon({
         AEG_SABRE_SCIMITAR_GENERAL,
         AEG_SABRE_SCIMITAR_INTERVIEW,
         AEG_SABRE_SCIMITAR_HISTORY
+    ],
+
+    images: [
+        AEG_IMAGE_SWORDS_RAPIER_SABRE
     ]
 })
 
@@ -8427,6 +8506,13 @@ WEAPONS.Short_sword[SOURCE.AEG.id] = new Weapon({
         }
     ],
 
+    images: [
+        {
+            pages: [103],
+            image: 'aeg_swords_short.png'
+        }
+    ],
+
     comment: `Size M looks incorrect. Short swords are an offhand weapon.`
 })
 
@@ -8472,6 +8558,13 @@ WEAPONS.Two_handed_sword[SOURCE.AEG.id] = new Weapon({
                 `The two-handed sword was a weapon of 13th century Teutonic origin. It was extensively used by German and Italian foot soldiers from the mid-15th to the late 16th century. In later years, the two-handed sword became largely a ceremonial or processional weapon, usually heavily decorated.`
             ],
             attribute: [AEG_ATTRIBUTE.HISTORY]
+        }
+    ],
+
+    images: [
+        {
+            pages: [103],
+            image: 'aeg_swords_two_handed.png'
         }
     ]
 })
