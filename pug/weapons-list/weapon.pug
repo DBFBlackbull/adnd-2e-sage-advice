@@ -43,10 +43,10 @@ body
                     - color = colorFlip(color)
                     +weaponRow(weapon, book, color, indents)
                 - indents = 1;
-                each hand in handedness
-                    - let grip = weaponObj.grip?.[hand.id]?.[book.id]
-                    if grip
-                        +weaponRow(grip, book, color, indents)
+                each attackMode in attackModes
+                    - let mode = weaponObj.grip?.[attackMode.id]?.[book.id]
+                    if mode
+                        +weaponRow(mode, book, color, indents)
                 if weaponObj.ammunition
                     each ammoType in weaponObj.ammunition
                         - let ammo = ammoType[book.id]
@@ -61,10 +61,10 @@ body
                 +descriptionEntries(weapon.descriptions, book, usedEntries)
             if weapon.comment
                 +comments(weapon, book, usedEntries)
-        each hand in handedness
-            - let grip = weaponObj.grip?.[hand.id]?.[book.id]
-            if grip && grip.descriptions
-                +descriptionEntries(grip.descriptions, book, usedEntries)
+        each attackMode in attackModes
+            - let mode = weaponObj.grip?.[attackMode.id]?.[book.id]
+            if mode && mode.descriptions
+                +descriptionEntries(mode.descriptions, book, usedEntries)
         if weaponObj.ammunition
             each ammoType in weaponObj.ammunition
                 - let ammo = ammoType[book.id]

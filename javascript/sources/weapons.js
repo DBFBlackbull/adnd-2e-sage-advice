@@ -1,4 +1,4 @@
-const {SOURCE, CURRENCY, SIZE, WEAPON_TYPE, HANDEDNESS, STRENGTH_BONUS, SAGE_ADVICE, } = require('../constants')
+const {SOURCE, CURRENCY, SIZE, WEAPON_TYPE, ATTACK_MODES, STRENGTH_BONUS, SAGE_ADVICE, } = require('../constants')
 const DRAGON_MAGAZINES = require('./sage-advice')
 
 function convertSageAdvice(issue, question) {
@@ -140,7 +140,7 @@ const WEAPONS = {};
 WEAPONS.Arquebus = {};
 WEAPONS.Battle_axe = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Belaying_pin = {};
@@ -153,7 +153,7 @@ WEAPONS.Blowgun = {
 };
 WEAPONS.Bo_stick = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Boku_toh = {};
@@ -189,7 +189,7 @@ WEAPONS.Cestus = {};
 WEAPONS.Chain = {};
 WEAPONS.Club = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Daikyu = {
@@ -219,13 +219,13 @@ WEAPONS.Dagger_stone = {};
 WEAPONS.Dart = {};
 WEAPONS.Footmans_flail = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Footmans_mace = {};
 WEAPONS.Footmans_pick = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Gaff_hook_attached = {};
@@ -234,38 +234,38 @@ WEAPONS.Hand_axe = {};
 //WEAPONS.Throwing_axe = {};
 WEAPONS.Harpoon = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Horsemans_flail = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Horsemans_mace = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Horsemans_pick = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Javelin = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Javelin_stone = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Jitte = {};
@@ -280,12 +280,12 @@ WEAPONS.Maul = {};
 WEAPONS.Main_gauche = {};
 WEAPONS.Mancatcher = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Morning_star = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Net = {};
@@ -294,109 +294,117 @@ WEAPONS.Nunchaku = {};
 // Polearms
 WEAPONS.Awl_pike = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Bardiche = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Bec_de_corbin = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Bill_guisarme = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Fauchard = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Fauchard_fork = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Glaive = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE_L.id]: {}
     }
 };
 WEAPONS.Glaive_guisarme = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE_L.id]: {}
     }
 };
 WEAPONS.Guisarme = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Guisarme_voulge = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Halberd = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Hook_fauchard = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Lasso = {};
 WEAPONS.Lucern_hammer = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Military_fork = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE_L.id]: {}
     }
 };
 WEAPONS.Naginata = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Partisan = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Ranseur = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Spetum = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Tetsubo = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Voulge = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 
 WEAPONS.Quarterstaff = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Sai = {};
@@ -420,23 +428,26 @@ WEAPONS.Staff_sling = {
 };
 WEAPONS.Spear = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Spear_stone = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Long_spear = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODES.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Stiletto = {};
@@ -444,9 +455,9 @@ WEAPONS.Stiletto = {};
 // Swords
 WEAPONS.Bastard_sword = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Broad_sword = {};
@@ -457,15 +468,15 @@ WEAPONS.Falchion = {};
 WEAPONS.Gladius = {};
 WEAPONS.Katana = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Khopesh = {};
 WEAPONS.Long_sword = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Rapier = {};
@@ -474,21 +485,21 @@ WEAPONS.Scimitar = {};
 WEAPONS.Short_sword = {};
 WEAPONS.Two_handed_sword = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Wakizashi = {};
 
 WEAPONS.Trident = {
     grip: {
-        [HANDEDNESS.ONE_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED.id]: {},
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.ONE_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED.id]: {},
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Warhammer = {
     grip: {
-        [HANDEDNESS.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
 WEAPONS.Whip = {};
@@ -558,12 +569,6 @@ WEAPONS.Arquebus[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Arquebus"}),
     pages: [94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.NONE,
-            handedness: [HANDEDNESS.TWO_HANDED.id],
-        }
-    ),
 
     descriptions: [
         PHB_3_ALLOWED_BY_DM,
@@ -596,12 +601,6 @@ WEAPONS.Battle_axe[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Blowgun[SOURCE.PHB.id] = new Weapon({
@@ -614,12 +613,6 @@ WEAPONS.Blowgun[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Blowgun"}),
     pages: [94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.NONE,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 })
 WEAPONS.Blowgun.ammunition.Barbed_dart[SOURCE.PHB.id] = new Ammunition({
     name: "Barbed Dart",
@@ -678,12 +671,6 @@ WEAPONS.Short_bow[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Short bow", related: PROFICIENCIES.PHB.BOWS}),
     pages: [73, 94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.BOW,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -712,12 +699,6 @@ WEAPONS.Long_bow[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Long bow", related: PROFICIENCIES.PHB.BOWS}),
     pages: [73, 94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.BOW,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -768,12 +749,6 @@ WEAPONS.Composite_short_bow[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Composite short bow", related: PROFICIENCIES.PHB.BOWS}),
     pages: [73, 94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.BOW,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -804,12 +779,6 @@ WEAPONS.Composite_long_bow[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Composite long bow", related: PROFICIENCIES.PHB.BOWS}),
     pages: [73, 94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.BOW,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -863,13 +832,6 @@ WEAPONS.Club[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Hand_crossbow[SOURCE.PHB.id] = new Weapon({
@@ -887,12 +849,6 @@ WEAPONS.Hand_crossbow[SOURCE.PHB.id] = new Weapon({
         PHB_CROSSBOW_DESCRIPTION
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.NONE,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 })
 
 WEAPONS.Hand_crossbow.ammunition.Hand_quarrel[SOURCE.PHB.id] = new Ammunition({
@@ -923,12 +879,6 @@ WEAPONS.Light_crossbow[SOURCE.PHB.id] = new Weapon({
         PHB_CROSSBOW_DESCRIPTION
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.NONE,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 })
 
 WEAPONS.Light_crossbow.ammunition.Light_quarrel[SOURCE.PHB.id] = new Ammunition({
@@ -958,12 +908,6 @@ WEAPONS.Heavy_crossbow[SOURCE.PHB.id] = new Weapon({
         PHB_CROSSBOW_DESCRIPTION
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.NONE,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 })
 
 WEAPONS.Heavy_crossbow.ammunition.Heavy_quarrel[SOURCE.PHB.id] = new Ammunition({
@@ -992,13 +936,6 @@ WEAPONS.Dagger[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Dart[SOURCE.PHB.id] = new Weapon({
@@ -1014,12 +951,6 @@ WEAPONS.Dart[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Dart"}),
     pages: [94, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 })
 
 WEAPONS.Footmans_flail[SOURCE.PHB.id] = new Weapon({
@@ -1037,12 +968,6 @@ WEAPONS.Footmans_flail[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Footmans_mace[SOURCE.PHB.id] = new Weapon({
@@ -1060,12 +985,6 @@ WEAPONS.Footmans_mace[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Footmans_pick[SOURCE.PHB.id] = new Weapon({
@@ -1079,12 +998,6 @@ WEAPONS.Footmans_pick[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Footman's pick"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Hand_axe[SOURCE.PHB.id] = new Weapon({
@@ -1104,13 +1017,6 @@ WEAPONS.Hand_axe[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Harpoon[SOURCE.PHB.id] = new Weapon({
@@ -1130,13 +1036,6 @@ WEAPONS.Harpoon[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Horsemans_flail[SOURCE.PHB.id] = new Weapon({
@@ -1154,12 +1053,6 @@ WEAPONS.Horsemans_flail[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Horsemans_mace[SOURCE.PHB.id] = new Weapon({
@@ -1177,12 +1070,6 @@ WEAPONS.Horsemans_mace[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Horsemans_pick[SOURCE.PHB.id] = new Weapon({
@@ -1200,12 +1087,6 @@ WEAPONS.Horsemans_pick[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Javelin[SOURCE.PHB.id] = new Weapon({
@@ -1225,13 +1106,6 @@ WEAPONS.Javelin[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Knife[SOURCE.PHB.id] = new Weapon({
@@ -1251,13 +1125,6 @@ WEAPONS.Knife[SOURCE.PHB.id] = new Weapon({
         PHB_RELATED_WEAPONS
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 const PBH_LANCE_DESCRIPTION = {
@@ -1280,12 +1147,6 @@ WEAPONS.Heavy_horse_lance[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Heavy horse lance"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.LANCE]
-        }
-    ),
 
     descriptions: [
         PHB_4_DOUBLE_DAMAGE_CHARGING_MOUNT,
@@ -1306,12 +1167,6 @@ WEAPONS.Light_horse_lance[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Light horse lance"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.LANCE]
-        }
-    ),
 
     descriptions: [
         PHB_4_DOUBLE_DAMAGE_CHARGING_MOUNT,
@@ -1332,12 +1187,6 @@ WEAPONS.Jousting_lance[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Jousting lance"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.LANCE]
-        }
-    ),
 
     descriptions: [
         PHB_4_DOUBLE_DAMAGE_CHARGING_MOUNT,
@@ -1358,12 +1207,6 @@ WEAPONS.Medium_horse_lance[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Medium horse lance"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.LANCE]
-        }
-    ),
 
     descriptions: [
         PHB_4_DOUBLE_DAMAGE_CHARGING_MOUNT,
@@ -1381,12 +1224,6 @@ WEAPONS.Mancatcher[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Mancatcher"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.NONE,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_2_DISMOUNT_RIDER,
@@ -1413,12 +1250,6 @@ WEAPONS.Morning_star[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Awl_pike[SOURCE.PHB.id] = new Weapon({
@@ -1434,12 +1265,6 @@ WEAPONS.Awl_pike[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Awl pike"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_5_DOUBLE_DAMAGE_RECEIVE_CHARGE,
@@ -1462,12 +1287,6 @@ WEAPONS.Bardiche[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Bardiche", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -1494,12 +1313,6 @@ WEAPONS.Bec_de_corbin[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Bec de corbin"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         {
@@ -1525,12 +1338,6 @@ WEAPONS.Bill_guisarme[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Bill-guisarme"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         {
@@ -1557,12 +1364,6 @@ WEAPONS.Fauchard[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Fauchard"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_POLEARM_FAUCHARD
@@ -1585,12 +1386,6 @@ WEAPONS.Fauchard_fork[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Fauchard-fork"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_POLEARM_FAUCHARD
@@ -1610,12 +1405,6 @@ WEAPONS.Glaive[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Glaive", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_1_DOUBLE_DAMAGE_AGAINST_L_CHARGE,
@@ -1644,12 +1433,6 @@ WEAPONS.Glaive_guisarme[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Glaive-guisarme", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_1_DOUBLE_DAMAGE_AGAINST_L_CHARGE,
@@ -1673,12 +1456,6 @@ WEAPONS.Guisarme[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Guisarme", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -1705,12 +1482,6 @@ WEAPONS.Guisarme_voulge[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Guisarme-voulge", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -1733,12 +1504,6 @@ WEAPONS.Halberd[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Halberd", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -1765,12 +1530,6 @@ WEAPONS.Hook_fauchard[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Hook fauchard"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         {
@@ -1793,12 +1552,6 @@ WEAPONS.Lucern_hammer[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Lucern hammer"}),
     pages: [94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_5_DOUBLE_DAMAGE_RECEIVE_CHARGE,
@@ -1826,12 +1579,6 @@ WEAPONS.Military_fork[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Military fork", related: PROFICIENCIES.PHB.POLEARMS}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_1_DOUBLE_DAMAGE_AGAINST_L_CHARGE,
@@ -1860,12 +1607,6 @@ WEAPONS.Partisan[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Partisan", related: PROFICIENCIES.PHB.POLEARMS}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_5_DOUBLE_DAMAGE_RECEIVE_CHARGE,
@@ -1894,12 +1635,6 @@ WEAPONS.Ranseur[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Ranseur", related: PROFICIENCIES.PHB.POLEARMS}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_5_DOUBLE_DAMAGE_RECEIVE_CHARGE,
@@ -1928,12 +1663,6 @@ WEAPONS.Spetum[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Spetum", related: PROFICIENCIES.PHB.POLEARMS}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_5_DOUBLE_DAMAGE_RECEIVE_CHARGE,
@@ -1961,12 +1690,6 @@ WEAPONS.Voulge[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Voulge", related: PROFICIENCIES.PHB.GLAIVES}),
     pages: [73, 94],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -1991,12 +1714,6 @@ WEAPONS.Quarterstaff[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Quarterstaff"}),
     pages: [95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 })
 
 WEAPONS.Scourge[SOURCE.PHB.id] = new Weapon({
@@ -2009,12 +1726,6 @@ WEAPONS.Scourge[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Scourge"}),
     pages: [95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         {
@@ -2035,12 +1746,6 @@ WEAPONS.Sickle[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Sickle"}),
     pages: [95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: []
 })
@@ -2055,12 +1760,6 @@ WEAPONS.Sling[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Sling", related: PROFICIENCIES.PHB.SLINGS}),
     pages: [73, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.TWO_HANDED.id]
-        }
-    ),
 
     descriptions: [PHB_RELATED_WEAPONS]
 })
@@ -2098,13 +1797,6 @@ WEAPONS.Spear[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Spear", related: PROFICIENCIES.PHB.SPEARS}),
     pages: [73, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            attackInMelee: true,
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS
@@ -2125,12 +1817,6 @@ WEAPONS.Staff_sling[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Staff sling", related: PROFICIENCIES.PHB.SLINGS}),
     pages: [73, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [PHB_RELATED_WEAPONS],
 })
@@ -2169,12 +1855,6 @@ WEAPONS.Bastard_sword[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Bastard sword", related: PROFICIENCIES.PHB.SWORDS}),
     pages: [73, 95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    ),
 
     descriptions: [
         PHB_RELATED_WEAPONS,
@@ -2185,13 +1865,13 @@ WEAPONS.Bastard_sword[SOURCE.PHB.id] = new Weapon({
     ]
 })
 
-WEAPONS.Bastard_sword.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.PHB.id] = {
+WEAPONS.Bastard_sword.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.PHB.id] = {
     name: "One-handed",
     speed: 6,
     damage: new Damage("1d8", "1d12"),
     pages: [95],
 }
-WEAPONS.Bastard_sword.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.PHB.id] = {
+WEAPONS.Bastard_sword.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.PHB.id] = {
     name: "Two-handed",
     speed: 8,
     damage: new Damage("2d4", "2d8"),
@@ -2212,12 +1892,6 @@ WEAPONS.Broad_sword[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Khopesh[SOURCE.PHB.id] = new Weapon({
@@ -2239,12 +1913,6 @@ WEAPONS.Khopesh[SOURCE.PHB.id] = new Weapon({
         }
     ],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Long_sword[SOURCE.PHB.id] = new Weapon({
@@ -2261,12 +1929,6 @@ WEAPONS.Long_sword[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Scimitar[SOURCE.PHB.id] = new Weapon({
@@ -2283,12 +1945,6 @@ WEAPONS.Scimitar[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Short_sword[SOURCE.PHB.id] = new Weapon({
@@ -2303,12 +1959,6 @@ WEAPONS.Short_sword[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Short sword"}),
     pages: [95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Two_handed_sword[SOURCE.PHB.id] = new Weapon({
@@ -2323,12 +1973,6 @@ WEAPONS.Two_handed_sword[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Two-handed sword"}),
     pages: [95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Trident[SOURCE.PHB.id] = new Weapon({
@@ -2344,12 +1988,6 @@ WEAPONS.Trident[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Warhammer[SOURCE.PHB.id] = new Weapon({
@@ -2367,12 +2005,6 @@ WEAPONS.Warhammer[SOURCE.PHB.id] = new Weapon({
 
     descriptions: [PHB_RELATED_WEAPONS],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 WEAPONS.Whip[SOURCE.PHB.id] = new Weapon({
@@ -2385,12 +2017,6 @@ WEAPONS.Whip[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Whip"}),
     pages: [95],
 
-    implementationVariables: new ImplementationVariables(
-        {
-            strength: STRENGTH_BONUS.FULL,
-            handedness: [HANDEDNESS.BY_SIZE]
-        }
-    )
 })
 
 //#endregion PHB
@@ -2578,7 +2204,7 @@ WEAPONS.Harpoon[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         FIGHTERS_HANDBOOK_PERCENTAGE_ONE_OR_TWO_HANDED,
     ]
 })
-WEAPONS.Harpoon.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Harpoon.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 7,
     damage: new Damage("1d4+1", "1d6+1"),
@@ -2586,13 +2212,13 @@ WEAPONS.Harpoon.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
 
     descriptions: [FIGHTERS_HANDBOOK_ONE_HAND_THROW]
 }
-WEAPONS.Harpoon.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Harpoon.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     speed: 7,
     damage: new Damage("2d4", "2d6"),
     pages: [93],
 }
-WEAPONS.Harpoon.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Harpoon.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 4,
     //damage: new Damage("2d4", "2d6"),
@@ -2622,7 +2248,7 @@ WEAPONS.Javelin[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
 
     comment: `No explicit range is given in the Fighter's Handbook. So it is assumed the same range as the PHB is used.`
 })
-WEAPONS.Javelin.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Javelin.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 4,
     damage: new Damage("1d4", "1d4"),
@@ -2630,13 +2256,13 @@ WEAPONS.Javelin.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
 
     descriptions: [FIGHTERS_HANDBOOK_ONE_HAND_THROW]
 }
-WEAPONS.Javelin.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Javelin.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     speed: 4,
     damage: new Damage("1d6", "1d6"),
     pages: [93],
 }
-WEAPONS.Javelin.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Javelin.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 1,
     //damage: new Damage("1d6", "1d6"),
@@ -2664,7 +2290,7 @@ WEAPONS.Spear[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         FIGHTERS_HANDBOOK_PERCENTAGE_ONE_OR_TWO_HANDED,
     ]
 })
-WEAPONS.Spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spear.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 6,
     damage: new Damage("1d6", "1d8"),
@@ -2674,7 +2300,7 @@ WEAPONS.Spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
         FIGHTERS_HANDBOOK_ONE_HAND_THROW
     ]
 }
-WEAPONS.Spear.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spear.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     footnote_marker: "#",
     speed: 6,
@@ -2685,7 +2311,7 @@ WEAPONS.Spear.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
         FIGHTERS_HANDBOOK_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
     ]
 }
-WEAPONS.Spear.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spear.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 3,
     // damage: new Damage("1d8+1", "2d6"),
@@ -2713,13 +2339,13 @@ WEAPONS.Long_spear[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         FIGHTERS_HANDBOOK_PERCENTAGE_ONE_OR_TWO_HANDED,
     ]
 })
-WEAPONS.Long_spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Long_spear.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 8,
     damage: new Damage("1d8", "1d8+1"),
     pages: [93, 95],
 }
-WEAPONS.Long_spear.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Long_spear.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     footnote_marker: "#",
     speed: 8,
@@ -2730,7 +2356,7 @@ WEAPONS.Long_spear.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] =
         FIGHTERS_HANDBOOK_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
     ]
 }
-WEAPONS.Long_spear.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Long_spear.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     // damage: new Damage("2d6", "3d6"),
@@ -2758,7 +2384,7 @@ WEAPONS.Trident[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         FIGHTERS_HANDBOOK_PERCENTAGE_ONE_OR_TWO_HANDED,
     ]
 })
-WEAPONS.Trident.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Trident.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 7,
     rate_of_fire: "1",
@@ -2768,13 +2394,13 @@ WEAPONS.Trident.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
 
     descriptions: [FIGHTERS_HANDBOOK_ONE_HAND_THROW]
 }
-WEAPONS.Trident.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Trident.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     speed: 7,
     damage: new Damage("1d8+1", "3d4"),
     pages: [93],
 }
-WEAPONS.Trident.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Trident.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 4,
     // damage: new Damage("1d8+1", "3d4"),
@@ -2859,7 +2485,7 @@ WEAPONS.Bo_stick[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
-WEAPONS.Bo_stick.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Bo_stick.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 1,
     // damage: new Damage("1d6", "1d4"),
@@ -3143,7 +2769,7 @@ WEAPONS.Javelin_stone[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         FIGHTERS_HANDBOOK_STONE_WEAPONS,
     ]
 })
-WEAPONS.Javelin_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Javelin_stone.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 4,
     rate_of_fire: "1",
@@ -3153,13 +2779,13 @@ WEAPONS.Javelin_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id
 
     descriptions: [FIGHTERS_HANDBOOK_ONE_HAND_THROW]
 }
-WEAPONS.Javelin_stone.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Javelin_stone.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     speed: 4,
     damage: new Damage("1d4+1", "1d6"),
     pages: [95],
 }
-WEAPONS.Javelin_stone.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Javelin_stone.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 1,
     // damage: new Damage("1d4+1", "1d6"),
@@ -3396,7 +3022,7 @@ WEAPONS.Naginata[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
-WEAPONS.Naginata.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Naginata.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 4,
     // damage: new Damage("1d8", "1d10"),
@@ -3435,7 +3061,7 @@ WEAPONS.Tetsubo[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
-WEAPONS.Tetsubo.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Tetsubo.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 4,
     // damage: new Damage("1d8", "1d8"),
@@ -3525,7 +3151,7 @@ WEAPONS.Spear_stone[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         FIGHTERS_HANDBOOK_STONE_WEAPONS
     ]
 })
-WEAPONS.Spear_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spear_stone.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 6,
     rate_of_fire: "1",
@@ -3535,13 +3161,13 @@ WEAPONS.Spear_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] 
 
     descriptions: [FIGHTERS_HANDBOOK_ONE_HAND_THROW]
 }
-WEAPONS.Spear_stone.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spear_stone.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Handed",
     speed: 6,
     damage: new Damage("1d6", "2d4"),
     pages: [95],
 }
-WEAPONS.Spear_stone.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spear_stone.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 3,
     // damage: new Damage("1d6", "2d4"),
@@ -3707,19 +3333,19 @@ WEAPONS.Katana[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
-WEAPONS.Katana.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Katana.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "One-handed",
     speed: 4,
     damage: new Damage("1d10", "1d12"),
     pages: [95],
 }
-WEAPONS.Katana.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Katana.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-handed",
     speed: 4,
     damage: new Damage("2d6", "2d6"),
     pages: [95],
 }
-WEAPONS.Katana.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Katana.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 1,
     // damage: new Damage("2d6", "2d6"),
@@ -3840,7 +3466,7 @@ WEAPONS.Awl_pike[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Awl_pike.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Awl_pike.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 10,
     pages: [63],
@@ -3857,7 +3483,7 @@ WEAPONS.Bardiche[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Bardiche.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Bardiche.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -3874,7 +3500,7 @@ WEAPONS.Bastard_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59]
 })
-WEAPONS.Bastard_sword.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Bastard_sword.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -3891,7 +3517,7 @@ WEAPONS.Battle_axe[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Battle_axe.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Battle_axe.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d8+1", "1d8+1"),
     pages: [63],
@@ -3908,7 +3534,7 @@ WEAPONS.Bec_de_corbin[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Bec_de_corbin.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Bec_de_corbin.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -3925,7 +3551,7 @@ WEAPONS.Bill_guisarme[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Bill_guisarme.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Bill_guisarme.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 7,
     pages: [63],
@@ -3950,7 +3576,7 @@ WEAPONS.Club[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Club.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Club.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d6+1", "1d3+1"),
     pages: [63],
@@ -4012,7 +3638,7 @@ WEAPONS.Fauchard[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Fauchard.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Fauchard.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -4029,7 +3655,7 @@ WEAPONS.Fauchard_fork[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Fauchard_fork.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Fauchard_fork.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -4045,7 +3671,7 @@ WEAPONS.Footmans_flail[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59]
 })
-WEAPONS.Footmans_flail.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Footmans_flail.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d6+2", "2d4+1"),
     pages: [63],
@@ -4061,7 +3687,7 @@ WEAPONS.Horsemans_flail[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59]
 })
-WEAPONS.Horsemans_flail.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Horsemans_flail.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d4+2", "1d4+2"),
     pages: [63],
@@ -4088,7 +3714,7 @@ WEAPONS.Horsemans_mace[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Horsemans_mace.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Horsemans_mace.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d6+1", "1d4+1"),
     pages: [63],
@@ -4105,7 +3731,7 @@ WEAPONS.Footmans_pick[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Footmans_pick.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Footmans_pick.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d6+2", "2d4+1"),
     pages: [63],
@@ -4122,7 +3748,7 @@ WEAPONS.Horsemans_pick[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Horsemans_pick.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Horsemans_pick.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d4+2", "1d4+1"),
     pages: [63],
@@ -4139,7 +3765,7 @@ WEAPONS.Glaive[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Glaive.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Glaive.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -4156,7 +3782,7 @@ WEAPONS.Glaive_guisarme[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Glaive_guisarme.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Glaive_guisarme.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -4173,7 +3799,7 @@ WEAPONS.Guisarme[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Guisarme.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Guisarme.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -4190,7 +3816,7 @@ WEAPONS.Guisarme_voulge[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Guisarme_voulge.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Guisarme_voulge.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 7,
     pages: [63],
@@ -4207,7 +3833,7 @@ WEAPONS.Halberd[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Halberd.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Halberd.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -4297,7 +3923,7 @@ WEAPONS.Hook_fauchard[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Hook_fauchard.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Hook_fauchard.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -4324,7 +3950,7 @@ WEAPONS.Long_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59]
 })
-WEAPONS.Long_sword.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Long_sword.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d8+1", "1d12+1"),
     pages: [63],
@@ -4341,7 +3967,7 @@ WEAPONS.Lucern_hammer[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Lucern_hammer.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Lucern_hammer.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -4358,7 +3984,7 @@ WEAPONS.Mancatcher[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Mancatcher.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Mancatcher.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 4,
     pages: [63],
@@ -4375,7 +4001,7 @@ WEAPONS.Military_fork[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Military_fork.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Military_fork.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 4,
     pages: [63],
@@ -4392,7 +4018,7 @@ WEAPONS.Morning_star[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Morning_star.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Morning_star.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("2d4+1", "1d6+1"),
     pages: [63],
@@ -4409,7 +4035,7 @@ WEAPONS.Partisan[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Partisan.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Partisan.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 6,
     pages: [63],
@@ -4424,7 +4050,7 @@ WEAPONS.Quarterstaff[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [60]
 })
-WEAPONS.Quarterstaff.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Quarterstaff.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 1,
     pages: [63],
@@ -4441,7 +4067,7 @@ WEAPONS.Ranseur[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Ranseur.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Ranseur.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -4504,7 +4130,7 @@ WEAPONS.Spetum[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Spetum.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Spetum.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 5,
     pages: [63],
@@ -4521,7 +4147,7 @@ WEAPONS.Two_handed_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59]
 })
-WEAPONS.Two_handed_sword.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Two_handed_sword.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 7,
     pages: [63],
@@ -4538,7 +4164,7 @@ WEAPONS.Voulge[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Voulge.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Voulge.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 7,
     pages: [63],
@@ -4555,7 +4181,7 @@ WEAPONS.Warhammer[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     }),
     pages: [59, 60]
 })
-WEAPONS.Warhammer.grip[HANDEDNESS.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+WEAPONS.Warhammer.grip[ATTACK_MODES.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     damage: new Damage("1d4+2", "1d4+1"),
     pages: [63],
@@ -5478,7 +5104,7 @@ WEAPONS.Club[SOURCE.AEG.id] = new Weapon({
                 `**Club**`,
                 `Most clubs are stout, hardwood sticks, narrow at the grip and wider at the end. This simple weapon has been used since mankin first began using tools. Anyone can find a good stout piece of wood and swing it; hence the club's widespread use.`,
                 `The club is the ancestor of the mace, since warriors eventually fitted their clubs with spikes and metal heads in order to increase their deadliness.`,
-                `As centuries passed, cultures began embracing civilization and advanced technology. They looked down on the club as a primitive tool and a barbarian weapon. Peasants often arm themselves with clubs, sometimes adpating them by adding iron spikes, resulting in the morningstar.`,
+                `As centuries passed, cultures began embracing civilization and advanced technology. They looked down on the club as a primitive tool and a barbarian weapon. Peasants often arm themselves with clubs, sometimes adapating them by adding iron spikes, resulting in the morningstar.`,
                 `Centaurs are often seen wielding clubs, since sylvan settings have ample wood for fashioning such weapons. Ogres also use clubs, since the weapon does not require brains to use or make.`
             ]
         },
@@ -6101,7 +5727,7 @@ WEAPONS.Harpoon[SOURCE.AEG.id] = new Weapon({
         }
     ]
 })
-WEAPONS.Harpoon.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Harpoon.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(20, CURRENCY.GP),
     weight_lbs: 6,
@@ -6111,7 +5737,7 @@ WEAPONS.Harpoon.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     damage: new Damage("1d4+1", "1d6+1"),
     pages: [108],
 })
-WEAPONS.Harpoon.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Harpoon.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     cost: new Cost(20, CURRENCY.GP),
     weight_lbs: 6,
@@ -6154,7 +5780,7 @@ WEAPONS.Javelin[SOURCE.AEG.id] = new Weapon({
 
     comment: `Size L looks like a typo as a weapon intended to be thrown should generally be size M (a one-handed weapon).`
 })
-WEAPONS.Javelin.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Javelin.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(5, CURRENCY.SP),
     weight_lbs: 2,
@@ -6164,7 +5790,7 @@ WEAPONS.Javelin.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     damage: new Damage("1d4", "1d4"),
     pages: [108],
 })
-WEAPONS.Javelin.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Javelin.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     cost: new Cost(5, CURRENCY.SP),
     weight_lbs: 2,
@@ -6188,7 +5814,7 @@ WEAPONS.Javelin_stone[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_JAVELINS
     ],
 })
-WEAPONS.Javelin_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Javelin_stone.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(5, CURRENCY.CP),
     weight_lbs: 2,
@@ -6198,7 +5824,7 @@ WEAPONS.Javelin_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon
     damage: new Damage("1d4", "1d4"),
     pages: [108],
 })
-WEAPONS.Javelin_stone.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Javelin_stone.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     cost: new Cost(5, CURRENCY.CP),
     weight_lbs: 2,
@@ -7790,7 +7416,7 @@ WEAPONS.Spear[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SPEARS
     ]
 })
-WEAPONS.Spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Spear.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(8, CURRENCY.SP),
     weight_lbs: 5,
@@ -7800,7 +7426,7 @@ WEAPONS.Spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     damage: new Damage("1d6", "1d8"),
     pages: [109],
 })
-WEAPONS.Spear.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Spear.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     footnote_marker: "#",
     cost: new Cost(8, CURRENCY.SP),
@@ -7838,7 +7464,7 @@ WEAPONS.Long_spear[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SPEARS
     ]
 })
-WEAPONS.Long_spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Long_spear.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(5, CURRENCY.GP),
     weight_lbs: 8,
@@ -7848,7 +7474,7 @@ WEAPONS.Long_spear.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     damage: new Damage("1d8", "1d8+1"),
     pages: [109],
 })
-WEAPONS.Long_spear.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Long_spear.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     footnote_marker: "#",
     cost: new Cost(5, CURRENCY.GP),
@@ -7878,7 +7504,7 @@ WEAPONS.Spear_stone[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SPEARS
     ]
 })
-WEAPONS.Spear_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Spear_stone.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(8, CURRENCY.CP),
     weight_lbs: 5,
@@ -7888,7 +7514,7 @@ WEAPONS.Spear_stone.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     damage: new Damage("1d4", "1d6"),
     pages: [109],
 })
-WEAPONS.Spear_stone.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Spear_stone.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     cost: new Cost(8, CURRENCY.CP),
     weight_lbs: 5,
@@ -8058,7 +7684,7 @@ WEAPONS.Bastard_sword[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SWORDS_BROAD_BASTARD_CLAYMORE
     ]
 })
-WEAPONS.Bastard_sword.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Bastard_sword.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(25, CURRENCY.GP),
     weight_lbs: 10,
@@ -8068,7 +7694,7 @@ WEAPONS.Bastard_sword.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon
     damage: new Damage("1d8", "1d12"),
     pages: [109]
 })
-WEAPONS.Bastard_sword.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Bastard_sword.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     cost: new Cost(25, CURRENCY.GP),
     weight_lbs: 10,
@@ -8592,7 +8218,7 @@ WEAPONS.Trident[SOURCE.AEG.id] = new Weapon({
         }
     ]
 })
-WEAPONS.Trident.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Trident.grip[ATTACK_MODES.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "One-handed",
     cost: new Cost(15, CURRENCY.GP),
     weight_lbs: 5,
@@ -8602,7 +8228,7 @@ WEAPONS.Trident.grip[HANDEDNESS.ONE_HANDED.id][SOURCE.AEG.id] = new Weapon({
     damage: new Damage("1d6+1", "3d4"),
     pages: [109]
 })
-WEAPONS.Trident.grip[HANDEDNESS.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
+WEAPONS.Trident.grip[ATTACK_MODES.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon({
     name: "Two-handed",
     cost: new Cost(15, CURRENCY.GP),
     weight_lbs: 5,

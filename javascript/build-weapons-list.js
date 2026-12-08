@@ -6,7 +6,7 @@ const jsFolder = path.join(sourceFolder, 'javascript');
 const htmlFolder = path.join(sourceFolder, 'html');
 const pugFolder = path.join(sourceFolder, 'pug');
 
-const {SOURCE, SAGE_ADVICE, HANDEDNESS} = require(path.join(jsFolder, 'constants.js'));
+const {SOURCE, SAGE_ADVICE, ATTACK_MODES} = require(path.join(jsFolder, 'constants.js'));
 const dragonMagazines = require(path.join(jsFolder, 'sources','sage-advice.js'));
 const weapons = require(path.join(jsFolder, 'sources','weapons.js'));
 
@@ -50,7 +50,7 @@ for (const [weaponKey, weaponObj] of Object.entries(weapons)) {
         pretty: true,
         bookPriority: bookPriority,
         weaponObj: weaponObj,
-        handedness: HANDEDNESS,
+        attackModes: ATTACK_MODES,
     });
 
     fs.writeFileSync(path.join(htmlFolder, 'weapons', fileName), html)

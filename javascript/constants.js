@@ -99,9 +99,17 @@ const WEAPON_TYPE = {
 const HANDEDNESS = {
     ONE_HANDED: {id: '1H', name: 'One-handed'},
     TWO_HANDED: {id: '2H', name: 'Two-handed'},
-    TWO_HANDED_SPECIALIZATION: {id: '2H-spec', name: 'Two-Hander Style Specialization'},
     BY_SIZE: {id: "By size", name: 'By size'},
     LANCE: {id: 'Lance', name: 'Lance'},
+}
+
+const ATTACK_MODES = {
+    ONE_HANDED: {id: '1H', name: 'One-handed'},
+    TWO_HANDED: {id: '2H', name: 'Two-handed'},
+    TWO_HANDED_SPECIALIZATION: {id: '2H-spec', name: 'Two-Hander Style Specialization'},
+    RECEIVE_CHARGE: {id: 'receive-charge', name: 'Set to receive a charge'},
+    RECEIVE_CHARGE_L: {id: 'receive-charge-large', name: 'Set to receive a charge vs. L'},
+    SPIKE_THRUST: {id: 'spike-thrust', name: 'Spike thrust'}
 }
 
 const STRENGTH_BONUS = {
@@ -120,5 +128,6 @@ module.exports = {
     SIZE,
     WEAPON_TYPE,
     HANDEDNESS,
+    ATTACK_MODES,
     STRENGTH_BONUS,
 };
