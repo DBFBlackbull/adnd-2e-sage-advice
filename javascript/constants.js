@@ -103,7 +103,7 @@ const HANDEDNESS = {
     LANCE: {id: 'Lance', name: 'Lance'},
 }
 
-const ATTACK_MODES = {
+const ATTACK_MODE = {
     ONE_HANDED: {id: '1H', name: 'One-handed'},
     TWO_HANDED: {id: '2H', name: 'Two-handed'},
     TWO_HANDED_SPECIALIZATION: {id: '2H-spec', name: 'Two-Hander Style Specialization'},
@@ -128,6 +128,6 @@ module.exports = {
     SIZE,
     WEAPON_TYPE,
     HANDEDNESS,
-    ATTACK_MODES,
+    ATTACK_MODE,
     STRENGTH_BONUS,
 };
