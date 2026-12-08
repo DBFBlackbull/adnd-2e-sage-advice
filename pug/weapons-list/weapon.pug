@@ -44,7 +44,7 @@ body
                     +weaponRow(weapon, book, color, indents)
                 - indents = 1;
                 each attackMode in attackModes
-                    - let mode = weaponObj.grip?.[attackMode.id]?.[book.id]
+                    - let mode = weaponObj.attack_mode?.[attackMode.id]?.[book.id]
                     if mode
                         +weaponRow(mode, book, color, indents)
                 if weaponObj.ammunition
@@ -62,7 +62,7 @@ body
             if weapon.comment
                 +comments(weapon, book, usedEntries)
         each attackMode in attackModes
-            - let mode = weaponObj.grip?.[attackMode.id]?.[book.id]
+            - let mode = weaponObj.attack_mode?.[attackMode.id]?.[book.id]
             if mode && mode.descriptions
                 +descriptionEntries(mode.descriptions, book, usedEntries)
         if weaponObj.ammunition
