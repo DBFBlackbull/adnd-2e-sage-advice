@@ -1172,7 +1172,7 @@ WEAPONS.Heavy_horse_lance[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Heavy_horse_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.MOUNTED_CHARGE.name,
     damage: new Damage("2d8+2", "6d6"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Light_horse_lance[SOURCE.PHB.id] = new Weapon({
@@ -1197,7 +1197,7 @@ WEAPONS.Light_horse_lance[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Light_horse_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.MOUNTED_CHARGE.name,
     damage: new Damage("2d6", "2d8"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Jousting_lance[SOURCE.PHB.id] = new Weapon({
@@ -1222,7 +1222,7 @@ WEAPONS.Jousting_lance[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Jousting_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.MOUNTED_CHARGE.name,
     damage: new Damage("2d3-2", "2d2-2"),
-    pages: [95,128],
+    pages: [94,95,128],
 
     comment: `damage values is a best guess at double damage. You could also roll the original and multiply by 2. The results are the same, but the probabilities are slightly different.`
 }
@@ -1249,7 +1249,7 @@ WEAPONS.Medium_horse_lance[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Medium_horse_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.MOUNTED_CHARGE.name,
     damage: new Damage("2d6+2", "4d6"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Mancatcher[SOURCE.PHB.id] = new Weapon({
@@ -1314,7 +1314,7 @@ WEAPONS.Awl_pike[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Awl_pike.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE.name,
     damage: new Damage("2d6", "2d12"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Bardiche[SOURCE.PHB.id] = new Weapon({
@@ -1464,7 +1464,7 @@ WEAPONS.Glaive[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Glaive.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
     damage: new Damage("2d6", "2d10"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Glaive_guisarme[SOURCE.PHB.id] = new Weapon({
@@ -1493,7 +1493,7 @@ WEAPONS.Glaive_guisarme[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Glaive_guisarme.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
     damage: new Damage("4d4", "4d6"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Guisarme[SOURCE.PHB.id] = new Weapon({
@@ -1620,7 +1620,7 @@ WEAPONS.Lucern_hammer[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Lucern_hammer.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE.name,
     damage: new Damage("4d4", "2d6"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Military_fork[SOURCE.PHB.id] = new Weapon({
@@ -1653,7 +1653,7 @@ WEAPONS.Military_fork[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Military_fork.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
     damage: new Damage("2d8", "4d4"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Partisan[SOURCE.PHB.id] = new Weapon({
@@ -1686,7 +1686,7 @@ WEAPONS.Partisan[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Partisan.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE.name,
     damage: new Damage("2d6", "2d6+2"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Ranseur[SOURCE.PHB.id] = new Weapon({
@@ -1719,7 +1719,7 @@ WEAPONS.Ranseur[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Ranseur.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE.name,
     damage: new Damage("4d4", "4d4"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Spetum[SOURCE.PHB.id] = new Weapon({
@@ -1752,7 +1752,7 @@ WEAPONS.Spetum[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Spetum.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE.name,
     damage: new Damage("2d6+2", "4d6"),
-    pages: [95,128]
+    pages: [94,95,128]
 }
 
 WEAPONS.Voulge[SOURCE.PHB.id] = new Weapon({
@@ -1886,7 +1886,7 @@ WEAPONS.Spear[SOURCE.PHB.id] = new Weapon({
 WEAPONS.Spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
     name: ATTACK_MODE.RECEIVE_CHARGE.name,
     damage: new Damage("2d6", "2d8"),
-    pages: [95,128],
+    pages: [94,95,128],
 
     descriptions: [
         {
@@ -2442,6 +2442,15 @@ WEAPONS.Long_spear.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBO
     name: "Two-handed",
     footnote_marker: "#",
     speed: 8,
+    damage: new Damage("2d6", "3d6"),
+    pages: [93, 95],
+
+    descriptions: [
+        FIGHTERS_HANDBOOK_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
+    ]
+}
+WEAPONS.Long_spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: "Two-handed",
     damage: new Damage("2d6", "3d6"),
     pages: [93, 95],
 
