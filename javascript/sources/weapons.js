@@ -386,7 +386,8 @@ WEAPONS.Military_fork = {
 };
 WEAPONS.Naginata = {
     attack_mode: {
-        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {},
+            [ATTACK_MODE.RECEIVE_CHARGE.id]: {}
     }
 };
 WEAPONS.Partisan = {
@@ -2404,10 +2405,14 @@ WEAPONS.Spear.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.id
         FIGHTERS_HANDBOOK_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
     ]
 }
+WEAPONS.Spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d8+2", "4d6"),
+    pages: [93],
+}
 WEAPONS.Spear.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
     speed: 3,
-    // damage: new Damage("1d8+1", "2d6"),
     pages: [63],
 
     descriptions: [FIGHTERS_HANDBOOK_2H_STYLE_SPEC_SPEED]
@@ -2450,13 +2455,9 @@ WEAPONS.Long_spear.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBO
     ]
 }
 WEAPONS.Long_spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-handed",
-    damage: new Damage("2d6", "3d6"),
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d6", "6d6"),
     pages: [93, 95],
-
-    descriptions: [
-        FIGHTERS_HANDBOOK_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
-    ]
 }
 WEAPONS.Long_spear.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
     name: "Two-Hander Style Specialization",
@@ -3131,6 +3132,15 @@ WEAPONS.Naginata.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FI
     pages: [63],
 
     descriptions: [FIGHTERS_HANDBOOK_2H_STYLE_SPEC_SPEED]
+}
+WEAPONS.Naginata.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d8", "2d10"),
+    pages: [95],
+
+    descriptions: [
+        FIGHTERS_HANDBOOK_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
+    ]
 }
 
 WEAPONS.Tetsubo[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
