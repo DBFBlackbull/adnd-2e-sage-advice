@@ -1439,6 +1439,11 @@ WEAPONS.Glaive[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Glaive.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
+    damage: new Damage("2d6", "2d10"),
+    pages: [95,128]
+}
 
 WEAPONS.Glaive_guisarme[SOURCE.PHB.id] = new Weapon({
     name: "Glaive-guisarme",
@@ -1463,6 +1468,11 @@ WEAPONS.Glaive_guisarme[SOURCE.PHB.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Glaive_guisarme.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
+    damage: new Damage("4d4", "4d6"),
+    pages: [95,128]
+}
 
 WEAPONS.Guisarme[SOURCE.PHB.id] = new Weapon({
     name: "Guisarme",
@@ -1618,6 +1628,11 @@ WEAPONS.Military_fork[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Military_fork.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
+    damage: new Damage("2d8", "4d4"),
+    pages: [95,128]
+}
 
 WEAPONS.Partisan[SOURCE.PHB.id] = new Weapon({
     name: "Partisan",
