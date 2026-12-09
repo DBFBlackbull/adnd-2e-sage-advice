@@ -107,6 +107,7 @@ const ATTACK_MODE = {
     ONE_HANDED: {id: '1H', name: 'One-handed'},
     TWO_HANDED: {id: '2H', name: 'Two-handed'},
     TWO_HANDED_SPECIALIZATION: {id: '2H-spec', name: 'Two-Hander Style Specialization'},
+    MOUNTED_CHARGE: {id: 'mounted-charge', name: 'Used from back of charging mount'},
     RECEIVE_CHARGE: {id: 'receive-charge', name: 'Set to receive a charge'},
     RECEIVE_CHARGE_L: {id: 'receive-charge-large', name: 'Set to receive a charge vs. L'},
     SPIKE_THRUST: {id: 'spike-thrust', name: 'Spike thrust'}

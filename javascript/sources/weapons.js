@@ -272,10 +272,26 @@ WEAPONS.Jitte = {};
 WEAPONS.Knife = {};
 WEAPONS.Knife_bone = {};
 WEAPONS.Knife_stone = {};
-WEAPONS.Heavy_horse_lance = {};
-WEAPONS.Light_horse_lance = {};
-WEAPONS.Jousting_lance = {};
-WEAPONS.Medium_horse_lance = {};
+WEAPONS.Heavy_horse_lance = {
+    attack_mode: {
+        [ATTACK_MODE.MOUNTED_CHARGE.id]: {},
+    }
+};
+WEAPONS.Light_horse_lance = {
+    attack_mode: {
+        [ATTACK_MODE.MOUNTED_CHARGE.id]: {},
+    }
+};
+WEAPONS.Jousting_lance = {
+    attack_mode: {
+        [ATTACK_MODE.MOUNTED_CHARGE.id]: {},
+    }
+};
+WEAPONS.Medium_horse_lance = {
+    attack_mode: {
+        [ATTACK_MODE.MOUNTED_CHARGE.id]: {},
+    }
+};
 WEAPONS.Maul = {};
 WEAPONS.Main_gauche = {};
 WEAPONS.Mancatcher = {
@@ -1265,7 +1281,6 @@ WEAPONS.Awl_pike[SOURCE.PHB.id] = new Weapon({
     proficiencies: new Proficiencies({single: "Awl pike"}),
     pages: [94],
 
-
     descriptions: [
         PHB_5_DOUBLE_DAMAGE_RECEIVE_CHARGE,
         {
@@ -1274,6 +1289,11 @@ WEAPONS.Awl_pike[SOURCE.PHB.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Awl_pike.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6", "2d12"),
+    pages: [95,128]
+}
 
 WEAPONS.Bardiche[SOURCE.PHB.id] = new Weapon({
     name: "Bardiche",
@@ -1565,6 +1585,11 @@ WEAPONS.Lucern_hammer[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Lucern_hammer.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d4", "2d6"),
+    pages: [95,128]
+}
 
 WEAPONS.Military_fork[SOURCE.PHB.id] = new Weapon({
     name: "Military fork",
@@ -1621,6 +1646,11 @@ WEAPONS.Partisan[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Partisan.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6", "2d6+2"),
+    pages: [95,128]
+}
 
 WEAPONS.Ranseur[SOURCE.PHB.id] = new Weapon({
     name: "Ranseur",
@@ -1649,6 +1679,11 @@ WEAPONS.Ranseur[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Ranseur.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d4", "4d4"),
+    pages: [95,128]
+}
 
 WEAPONS.Spetum[SOURCE.PHB.id] = new Weapon({
     name: "Spetum",
@@ -1677,6 +1712,11 @@ WEAPONS.Spetum[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Spetum.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6+2", "4d6"),
+    pages: [95,128]
+}
 
 WEAPONS.Voulge[SOURCE.PHB.id] = new Weapon({
     name: "Voulge",
