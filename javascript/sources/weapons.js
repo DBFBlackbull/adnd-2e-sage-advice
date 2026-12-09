@@ -415,7 +415,8 @@ WEAPONS.Tetsubo = {
 };
 WEAPONS.Voulge = {
     attack_mode: {
-        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODE.RECEIVE_CHARGE.id]: {},
     }
 };
 
@@ -6666,6 +6667,11 @@ WEAPONS.Awl_pike[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_AWL_BARDICHE_BEC_BILL_FAUCHARD
     ]
 })
+WEAPONS.Awl_pike.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6", "2d12"),
+    pages: [108,109]
+}
 
 WEAPONS.Bardiche[SOURCE.AEG.id] = new Weapon({
     name: "Bardiche",
@@ -7092,6 +7098,11 @@ WEAPONS.Lucern_hammer[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
+WEAPONS.Lucern_hammer.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d4", "2d6"),
+    pages: [109]
+}
 
 WEAPONS.Military_fork[SOURCE.AEG.id] = new Weapon({
     name: "Military fork",
@@ -7172,6 +7183,11 @@ WEAPONS.Partisan[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
+WEAPONS.Partisan.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6", "2d6+2"),
+    pages: [109]
+}
 
 WEAPONS.Ranseur[SOURCE.AEG.id] = new Weapon({
     name: "Ranseur",
@@ -7205,6 +7221,11 @@ WEAPONS.Ranseur[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
+WEAPONS.Ranseur.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d4", "4d4"),
+    pages: [109]
+}
 
 WEAPONS.Spetum[SOURCE.AEG.id] = new Weapon({
     name: "Spetum",
@@ -7237,6 +7258,11 @@ WEAPONS.Spetum[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
+WEAPONS.Spetum.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6+2", "4d6"),
+    pages: [109]
+}
 
 WEAPONS.Voulge[SOURCE.AEG.id] = new Weapon({
     name: "Voulge",
@@ -7276,6 +7302,11 @@ WEAPONS.Voulge[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
+WEAPONS.Voulge.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d4", "4d4"),
+    pages: [109]
+}
 
 WEAPONS.Quarterstaff[SOURCE.AEG.id] = new Weapon({
     name: "Quarterstaff",
@@ -7573,6 +7604,11 @@ WEAPONS.Spear.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.AEG.id] = new Weapon
         AEG_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
     ]
 })
+WEAPONS.Spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d8+2", "4d6"),
+    pages: [109]
+}
 
 WEAPONS.Long_spear[SOURCE.AEG.id] = new Weapon({
     name: "Spear, long",
@@ -7621,6 +7657,11 @@ WEAPONS.Long_spear.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.AEG.id] = new W
         AEG_HASHTAG_DOUBLE_DAMAGE_RECEIVE_CHARGE
     ]
 })
+WEAPONS.Long_spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("4d6", "6d6"),
+    pages: [109]
+}
 
 WEAPONS.Spear_stone[SOURCE.AEG.id] = new Weapon({
     name: "Spear, stone",
