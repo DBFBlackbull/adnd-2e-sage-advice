@@ -1861,6 +1861,22 @@ WEAPONS.Spear[SOURCE.PHB.id] = new Weapon({
         PHB_IMAGE_POLEARM_SPEAR
     ]
 })
+WEAPONS.Spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.PHB.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE.name,
+    damage: new Damage("2d6", "2d8"),
+    pages: [95,128],
+
+    descriptions: [
+        {
+            pages: [128],
+            text: [
+                `**Charging an Opponent**`,
+                `...`,
+                `Finally, if the defender is using a spear or polearm weapon and sets it against the charge (bracing the butt against a stone or his foot), he inflicts double damage on a successful hit.`
+            ]
+        }
+    ]
+}
 
 WEAPONS.Staff_sling[SOURCE.PHB.id] = new Weapon({
     name: "Staff sling",
