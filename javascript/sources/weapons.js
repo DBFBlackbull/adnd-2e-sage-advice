@@ -6114,6 +6114,11 @@ WEAPONS.Heavy_horse_lance[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_LANCES
     ]
 })
+WEAPONS.Heavy_horse_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.MOUNTED_CHARGE.name,
+    damage: new Damage("2d8+2", "6d6"),
+    pages: [108,109]
+}
 
 WEAPONS.Jousting_lance[SOURCE.AEG.id] = new Weapon({
     name: "Jousting lance",
@@ -6146,6 +6151,11 @@ WEAPONS.Jousting_lance[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_LANCES
     ]
 })
+WEAPONS.Jousting_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.MOUNTED_CHARGE.name,
+    damage: new Damage("2d3-2", "2d2-2"),
+    pages: [108,109]
+}
 
 WEAPONS.Light_horse_lance[SOURCE.AEG.id] = new Weapon({
     name: "Light horse lance",
@@ -6171,6 +6181,11 @@ WEAPONS.Light_horse_lance[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_LANCES
     ]
 })
+WEAPONS.Light_horse_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.MOUNTED_CHARGE.name,
+    damage: new Damage("2d6", "2d8"),
+    pages: [108,109]
+}
 
 WEAPONS.Medium_horse_lance[SOURCE.AEG.id] = new Weapon({
     name: "Medium horse lance",
@@ -6196,6 +6211,11 @@ WEAPONS.Medium_horse_lance[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_LANCES
     ]
 })
+WEAPONS.Medium_horse_lance.attack_mode[ATTACK_MODE.MOUNTED_CHARGE.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.MOUNTED_CHARGE.name,
+    damage: new Damage("2d6+2", "4d6"),
+    pages: [108,109]
+}
 
 WEAPONS.Lasso[SOURCE.AEG.id] = new Weapon({
     name: "Lasso",
