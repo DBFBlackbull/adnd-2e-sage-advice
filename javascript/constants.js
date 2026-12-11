@@ -110,7 +110,8 @@ const ATTACK_MODE = {
     MOUNTED_CHARGE: {id: 'mounted-charge', name: 'Used from back of charging mount'},
     RECEIVE_CHARGE: {id: 'receive-charge', name: 'Set to receive a charge'},
     RECEIVE_CHARGE_L: {id: 'receive-charge-large', name: 'Set to receive a charge vs. L'},
-    SPIKE_THRUST: {id: 'spike-thrust', name: 'Spike thrust'}
+    SPIKE_THRUST: {id: 'spike-thrust', name: 'Spike thrust'},
+    METAL_GAUNTLET_PUNCH: {id: 'iron-gauntlet', name: 'Metal gauntlet punch'},
 }
 
 const STRENGTH_BONUS = {

@@ -294,7 +294,11 @@ WEAPONS.Medium_horse_lance = {
     }
 };
 WEAPONS.Maul = {};
-WEAPONS.Main_gauche = {};
+WEAPONS.Main_gauche = {
+    attack_mode: {
+        [ATTACK_MODE.METAL_GAUNTLET_PUNCH.id]: {},
+    }
+};
 WEAPONS.Mancatcher = {
     attack_mode: {
         [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
@@ -479,9 +483,17 @@ WEAPONS.Bastard_sword = {
         [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
-WEAPONS.Broad_sword = {};
+WEAPONS.Broad_sword = {
+    attack_mode: {
+        [ATTACK_MODE.METAL_GAUNTLET_PUNCH.id]: {}
+    }
+};
 WEAPONS.Claymore = {};
-WEAPONS.Cutlass = {};
+WEAPONS.Cutlass = {
+    attack_mode: {
+        [ATTACK_MODE.METAL_GAUNTLET_PUNCH.id]: {},
+    }
+};
 WEAPONS.Drusus = {};
 WEAPONS.Falchion = {};
 WEAPONS.Gladius = {};
@@ -498,8 +510,16 @@ WEAPONS.Long_sword = {
         [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
-WEAPONS.Rapier = {};
-WEAPONS.Sabre = {};
+WEAPONS.Rapier = {
+    attack_mode: {
+        [ATTACK_MODE.METAL_GAUNTLET_PUNCH.id]: {},
+    }
+};
+WEAPONS.Sabre = {
+    attack_mode: {
+        [ATTACK_MODE.METAL_GAUNTLET_PUNCH.id]: {},
+    }
+};
 WEAPONS.Scimitar = {};
 WEAPONS.Short_sword = {};
 WEAPONS.Two_handed_sword = {
@@ -3036,6 +3056,11 @@ WEAPONS.Main_gauche[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Main_gauche.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: "Iron gauntlet punch",
+    damage: new Damage("1d3", "1d3"),
+    pages: [104]
+}
 
 WEAPONS.Net[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     name: "Net",
@@ -3357,6 +3382,11 @@ WEAPONS.Cutlass[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Cutlass.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
+    damage: new Damage("1d3", "1d3"),
+    pages: [100]
+}
 
 WEAPONS.Short_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     name: "Short sword",
@@ -3503,6 +3533,11 @@ WEAPONS.Rapier[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Rapier.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: "Iron gauntlet punch",
+    damage: new Damage("1d3", "1d3"),
+    pages: [104]
+}
 
 WEAPONS.Sabre[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     name: "Sabre",
@@ -3534,6 +3569,11 @@ WEAPONS.Sabre[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Sabre.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: "Iron gauntlet punch",
+    damage: new Damage("1d3", "1d3"),
+    pages: [104]
+}
 
 WEAPONS.Wakizashi[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     name: "Wakizashi",
@@ -6392,6 +6432,11 @@ WEAPONS.Main_gauche[SOURCE.AEG.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Main_gauche.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.AEG.id] = {
+    name: "Iron gauntlet punch",
+    damage: new Damage("1d3", "1d3"),
+    pages: [98]
+}
 
 WEAPONS.Mancatcher[SOURCE.AEG.id] = new Weapon({
     name: "Mancatcher",
@@ -7945,6 +7990,11 @@ WEAPONS.Broad_sword[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SWORDS_BROAD_BASTARD_CLAYMORE
     ]
 })
+WEAPONS.Broad_sword.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
+    damage: new Damage("1d3", "1d3"),
+    pages: [98]
+}
 
 WEAPONS.Claymore[SOURCE.AEG.id] = new Weapon({
     name: "Claymore",
@@ -8220,6 +8270,11 @@ WEAPONS.Rapier[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SWORDS_RAPIER_SABRE
     ]
 })
+WEAPONS.Rapier.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
+    damage: new Damage("1d3", "1d3"),
+    pages: [98]
+}
 
 const AEG_SABRE_SCIMITAR_GENERAL = {
     pages: [103],
@@ -8274,6 +8329,11 @@ WEAPONS.Sabre[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_SWORDS_RAPIER_SABRE
     ]
 })
+WEAPONS.Sabre.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
+    damage: new Damage("1d3", "1d3"),
+    pages: [103]
+}
 
 WEAPONS.Scimitar[SOURCE.AEG.id] = new Weapon({
     name: "Scimitar",
