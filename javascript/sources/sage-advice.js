@@ -2641,7 +2641,10 @@ DRAGON_MAGAZINES[158] = {
             answer: [
                 `Speed factor is irrelevant in the case of the minor death; it always strikes first. In a character's hands, a scythe makes a cumbersome weapon at best. I suggest the following statistics: cost 5 gp; weight 7 lbs.; size L; type P/S (the blade has both a curved cutting edge and a sharp point); speed factor 10; damage 2d4 (S-M)/1dG (L).`,
             ],
-            comment: `1dG is clearly wrong and maybe should be 1d10. Size L contradicts Priest's, Druid's, Ranger's Handbook. Combat & Tactics agree on the size.`,
+            comment: [
+                `1dG is clearly wrong and maybe should be 1d10. Size L contradicts Priest's, Druid's, Ranger's Handbook. Combat & Tactics agree on the size.`,
+                `The release of this magazine comes only one month after the release of *The Complete Priest's Handbook*. It is very likely that the question for this Sage Advice was posted and answered well before the *Priest's Handbook* was released, or that Skip Williams was not aware of of the statistics of the book or had not read it yet.`
+            ],
             attributes: [GAME_SYSTEM.SECOND_EDITION],
         },
         {
