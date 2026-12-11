@@ -140,7 +140,8 @@ const WEAPONS = {};
 WEAPONS.Arquebus = {};
 WEAPONS.Battle_axe = {
     attack_mode: {
-        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODE.SPIKE_THRUST.id]: {},
     }
 };
 WEAPONS.Belaying_pin = {};
@@ -521,7 +522,8 @@ WEAPONS.Trident = {
 };
 WEAPONS.Warhammer = {
     attack_mode: {
-        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
+        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {},
+        [ATTACK_MODE.SPIKE_THRUST.id]: {},
     }
 };
 WEAPONS.Whip = {};
@@ -4699,6 +4701,11 @@ WEAPONS.Battle_axe[SOURCE.AEG.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Battle_axe.attack_mode[ATTACK_MODE.SPIKE_THRUST.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.SPIKE_THRUST.name,
+    damage: new Damage("1d3", "1d3"),
+    pages: [55]
+}
 
 WEAPONS.Belaying_pin[SOURCE.AEG.id] = new Weapon({
     name: "Belaying pin",
@@ -5141,6 +5148,7 @@ WEAPONS.Caltrop[SOURCE.AEG.id] = new Weapon({
     speed: "n/a",
     damage: new Damage("1", "1d2"),
     pages: [108],
+    comment: `Unclear why the damage is listed as 1 / 1d2 when the description below indicates 1d4. Is this damage intended for when the caltrop is thrown at a person?`,
 
     descriptions: [
         {
@@ -5227,7 +5235,7 @@ WEAPONS.Club[SOURCE.AEG.id] = new Weapon({
                 `**Club**`,
                 `Most clubs are stout, hardwood sticks, narrow at the grip and wider at the end. This simple weapon has been used since mankin first began using tools. Anyone can find a good stout piece of wood and swing it; hence the club's widespread use.`,
                 `The club is the ancestor of the mace, since warriors eventually fitted their clubs with spikes and metal heads in order to increase their deadliness.`,
-                `As centuries passed, cultures began embracing civilization and advanced technology. They looked down on the club as a primitive tool and a barbarian weapon. Peasants often arm themselves with clubs, sometimes adapating them by adding iron spikes, resulting in the morningstar.`,
+                `As centuries passed, cultures began embracing civilization and advanced technology. They looked down on the club as a primitive tool and a barbarian weapon. Peasants often arm themselves with clubs, sometimes adapting them by adding iron spikes, resulting in the morningstar.`,
                 `Centaurs are often seen wielding clubs, since sylvan settings have ample wood for fashioning such weapons. Ogres also use clubs, since the weapon does not require brains to use or make.`
             ]
         },
@@ -8475,6 +8483,11 @@ WEAPONS.Warhammer[SOURCE.AEG.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Warhammer.attack_mode[ATTACK_MODE.SPIKE_THRUST.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.SPIKE_THRUST.name,
+    damage: new Damage("1d3", "1d3"),
+    pages: [106]
+}
 
 WEAPONS.Whip[SOURCE.AEG.id] = new Weapon({
     name: "Whip",
