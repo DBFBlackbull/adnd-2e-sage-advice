@@ -111,9 +111,9 @@ class Weapon {
             proficiencies,
             pages,
             implementationVariables,
+            comment,
             descriptions,
             images,
-            comment
         }
     ) {
         this.name = name
@@ -130,9 +130,9 @@ class Weapon {
         this.proficiencies = proficiencies
         this.pages = pages
         // this.implmentationVariables = implementationVariables
+        this.comment = comment
         this.descriptions = descriptions
         this.images = images
-        this.comment = comment
     }
 }
 
@@ -4459,6 +4459,12 @@ WEAPONS.Scythe[SOURCE.PRIESTS_HANDBOOK.id] = new Weapon({
 //#endregion
 
 //#region SageAdvice158
+const SAGE_158 = convertSageAdvice(158, 0);
+SAGE_158.comment = [
+    SAGE_158.comment,
+    ``,
+    `The release of this magazine comes only one month after the release of *The Complete Priest's Handbook*. It is very likely that the question for this Sage Advice was posted and answered well before the *Priest's Handbook* was released, or that Skip Williams was not aware of of the statistics of the book. The Sage Advice really says "1dG", clearly a typo.`
+]
 WEAPONS.Scythe[SAGE_ADVICE.ISSUE_158.id] = new Weapon({
     name: "Scythe",
     cost: new Cost(5, CURRENCY.GP),
@@ -4471,10 +4477,8 @@ WEAPONS.Scythe[SAGE_ADVICE.ISSUE_158.id] = new Weapon({
     pages: [71],
 
     descriptions: [
-        convertSageAdvice(158, 0),
+        SAGE_158,
     ],
-
-    comment: `The release of this magazine comes only one month after the release of *The Complete Priest's Handbook*. It is very likely that the question for this Sage Advice was posted and answered well before the *Priest's Handbook* was released, or that Skip Williams was not aware of of the statistics of the book. The Sage Advice really says "1dG", clearly a typo.`
 })
 //#endregion
 

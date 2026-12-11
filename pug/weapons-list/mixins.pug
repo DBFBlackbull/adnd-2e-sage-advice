@@ -166,9 +166,9 @@ mixin descriptionEntries(descriptions, book, usedEntries)
                     |  !{formatInput(entry.comment, book.id, entry.pages)}
 
 mixin comments(obj, book, usedEntries)
-    if usedEntries[obj.comment]
+    if usedEntries[obj.comment.toString()]
         - return
-    - usedEntries[obj.comment] = true
+    - usedEntries[obj.comment.toString()] = true
     span(class="title") #{book.title} p. #{obj.pages.join(', ')}
     br
     span(class="comment")
