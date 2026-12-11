@@ -3057,7 +3057,7 @@ WEAPONS.Main_gauche[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     ]
 })
 WEAPONS.Main_gauche.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Iron gauntlet punch",
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
     damage: new Damage("1d3", "1d3"),
     pages: [104]
 }
@@ -3534,7 +3534,7 @@ WEAPONS.Rapier[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     ]
 })
 WEAPONS.Rapier.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Iron gauntlet punch",
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
     damage: new Damage("1d3", "1d3"),
     pages: [104]
 }
@@ -3570,7 +3570,7 @@ WEAPONS.Sabre[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     ]
 })
 WEAPONS.Sabre.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Iron gauntlet punch",
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
     damage: new Damage("1d3", "1d3"),
     pages: [104]
 }
@@ -6433,7 +6433,7 @@ WEAPONS.Main_gauche[SOURCE.AEG.id] = new Weapon({
     ]
 })
 WEAPONS.Main_gauche.attack_mode[ATTACK_MODE.METAL_GAUNTLET_PUNCH.id][SOURCE.AEG.id] = {
-    name: "Iron gauntlet punch",
+    name: ATTACK_MODE.METAL_GAUNTLET_PUNCH.name,
     damage: new Damage("1d3", "1d3"),
     pages: [98]
 }
