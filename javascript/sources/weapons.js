@@ -506,7 +506,11 @@ WEAPONS.Two_handed_sword = {
         [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
     }
 };
-WEAPONS.Wakizashi = {};
+WEAPONS.Wakizashi = {
+    attack_mode: {
+        [ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id]: {}
+    }
+};
 
 WEAPONS.Trident = {
     attack_mode: {
@@ -2314,7 +2318,7 @@ WEAPONS.Harpoon.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.
     pages: [93],
 }
 WEAPONS.Harpoon.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 4,
     //damage: new Damage("2d4", "2d6"),
     pages: [63],
@@ -2358,7 +2362,7 @@ WEAPONS.Javelin.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.
     pages: [93],
 }
 WEAPONS.Javelin.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 1,
     //damage: new Damage("1d6", "1d6"),
     pages: [63],
@@ -2412,7 +2416,7 @@ WEAPONS.Spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.FIGHTERS_HANDBOO
     pages: [93],
 }
 WEAPONS.Spear.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 3,
     pages: [63],
 
@@ -2461,7 +2465,7 @@ WEAPONS.Long_spear.attack_mode[ATTACK_MODE.RECEIVE_CHARGE.id][SOURCE.FIGHTERS_HA
     pages: [93, 95],
 }
 WEAPONS.Long_spear.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     // damage: new Damage("2d6", "3d6"),
     pages: [63],
@@ -2505,7 +2509,7 @@ WEAPONS.Trident.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.
     pages: [93],
 }
 WEAPONS.Trident.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 4,
     // damage: new Damage("1d8+1", "3d4"),
     pages: [63],
@@ -2590,7 +2594,7 @@ WEAPONS.Bo_stick[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     ]
 })
 WEAPONS.Bo_stick.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 1,
     // damage: new Damage("1d6", "1d4"),
     pages: [63],
@@ -2890,7 +2894,7 @@ WEAPONS.Javelin_stone.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HAN
     pages: [95],
 }
 WEAPONS.Javelin_stone.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 1,
     // damage: new Damage("1d4+1", "1d6"),
     pages: [63],
@@ -3127,7 +3131,7 @@ WEAPONS.Naginata[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     ]
 })
 WEAPONS.Naginata.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 4,
     // damage: new Damage("1d8", "1d10"),
     pages: [63],
@@ -3175,7 +3179,7 @@ WEAPONS.Tetsubo[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     ]
 })
 WEAPONS.Tetsubo.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 4,
     // damage: new Damage("1d8", "1d8"),
     pages: [63],
@@ -3281,7 +3285,7 @@ WEAPONS.Spear_stone.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDB
     pages: [95],
 }
 WEAPONS.Spear_stone.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 3,
     // damage: new Damage("1d6", "2d4"),
     pages: [63],
@@ -3459,7 +3463,7 @@ WEAPONS.Katana.attack_mode[ATTACK_MODE.TWO_HANDED.id][SOURCE.FIGHTERS_HANDBOOK.i
     pages: [95],
 }
 WEAPONS.Katana.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 1,
     // damage: new Damage("2d6", "2d6"),
     pages: [63],
@@ -3559,6 +3563,14 @@ WEAPONS.Wakizashi[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
         }
     ]
 })
+WEAPONS.Wakizashi.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
+    damage: new Damage("1d8+1", "1d8+1"),
+    pages: [95],
+    comment: `Wakizashi is considered for Two-Hander Style Specialization, despite missing from the list, because it is mentioned in the footnote.`,
+
+    descriptions: [FIGHTERS_HANDBOOK_2H_STYLE_SPEC_ONE_HANDER],
+}
 
 // Catchup from PHB weapons
 
@@ -3580,7 +3592,7 @@ WEAPONS.Awl_pike[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Awl_pike.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 10,
     pages: [63],
 
@@ -3597,7 +3609,7 @@ WEAPONS.Bardiche[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Bardiche.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -3614,7 +3626,7 @@ WEAPONS.Bastard_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59]
 })
 WEAPONS.Bastard_sword.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -3631,7 +3643,7 @@ WEAPONS.Battle_axe[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Battle_axe.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d8+1", "1d8+1"),
     pages: [63],
 
@@ -3648,7 +3660,7 @@ WEAPONS.Bec_de_corbin[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Bec_de_corbin.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -3665,7 +3677,7 @@ WEAPONS.Bill_guisarme[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Bill_guisarme.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 7,
     pages: [63],
 
@@ -3690,7 +3702,7 @@ WEAPONS.Club[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Club.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d6+1", "1d3+1"),
     pages: [63],
 
@@ -3752,7 +3764,7 @@ WEAPONS.Fauchard[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Fauchard.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -3769,7 +3781,7 @@ WEAPONS.Fauchard_fork[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Fauchard_fork.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -3785,7 +3797,7 @@ WEAPONS.Footmans_flail[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59]
 })
 WEAPONS.Footmans_flail.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d6+2", "2d4+1"),
     pages: [63],
 
@@ -3801,7 +3813,7 @@ WEAPONS.Horsemans_flail[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59]
 })
 WEAPONS.Horsemans_flail.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d4+2", "1d4+2"),
     pages: [63],
 
@@ -3828,7 +3840,7 @@ WEAPONS.Horsemans_mace[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Horsemans_mace.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d6+1", "1d4+1"),
     pages: [63],
 
@@ -3845,7 +3857,7 @@ WEAPONS.Footmans_pick[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Footmans_pick.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d6+2", "2d4+1"),
     pages: [63],
 
@@ -3862,7 +3874,7 @@ WEAPONS.Horsemans_pick[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Horsemans_pick.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d4+2", "1d4+1"),
     pages: [63],
 
@@ -3879,7 +3891,7 @@ WEAPONS.Glaive[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Glaive.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -3896,7 +3908,7 @@ WEAPONS.Glaive_guisarme[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Glaive_guisarme.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -3913,7 +3925,7 @@ WEAPONS.Guisarme[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Guisarme.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -3930,7 +3942,7 @@ WEAPONS.Guisarme_voulge[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Guisarme_voulge.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 7,
     pages: [63],
 
@@ -3947,7 +3959,7 @@ WEAPONS.Halberd[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Halberd.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -4037,7 +4049,7 @@ WEAPONS.Hook_fauchard[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Hook_fauchard.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -4064,7 +4076,7 @@ WEAPONS.Long_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59]
 })
 WEAPONS.Long_sword.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d8+1", "1d12+1"),
     pages: [63],
 
@@ -4081,7 +4093,7 @@ WEAPONS.Lucern_hammer[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Lucern_hammer.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -4098,7 +4110,7 @@ WEAPONS.Mancatcher[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Mancatcher.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 4,
     pages: [63],
 
@@ -4115,7 +4127,7 @@ WEAPONS.Military_fork[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Military_fork.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 4,
     pages: [63],
 
@@ -4132,7 +4144,7 @@ WEAPONS.Morning_star[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Morning_star.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("2d4+1", "1d6+1"),
     pages: [63],
 
@@ -4149,7 +4161,7 @@ WEAPONS.Partisan[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Partisan.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 6,
     pages: [63],
 
@@ -4164,7 +4176,7 @@ WEAPONS.Quarterstaff[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [60]
 })
 WEAPONS.Quarterstaff.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 1,
     pages: [63],
 
@@ -4181,7 +4193,7 @@ WEAPONS.Ranseur[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Ranseur.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -4244,7 +4256,7 @@ WEAPONS.Spetum[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Spetum.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 5,
     pages: [63],
 
@@ -4261,7 +4273,7 @@ WEAPONS.Two_handed_sword[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59]
 })
 WEAPONS.Two_handed_sword.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 7,
     pages: [63],
 
@@ -4278,7 +4290,7 @@ WEAPONS.Voulge[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Voulge.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     speed: 7,
     pages: [63],
 
@@ -4295,7 +4307,7 @@ WEAPONS.Warhammer[SOURCE.FIGHTERS_HANDBOOK.id] = new Weapon({
     pages: [59, 60]
 })
 WEAPONS.Warhammer.attack_mode[ATTACK_MODE.TWO_HANDED_SPECIALIZATION.id][SOURCE.FIGHTERS_HANDBOOK.id] = {
-    name: "Two-Hander Style Specialization",
+    name: ATTACK_MODE.TWO_HANDED_SPECIALIZATION.name,
     damage: new Damage("1d4+2", "1d4+1"),
     pages: [63],
 
@@ -6886,6 +6898,11 @@ WEAPONS.Glaive[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
+WEAPONS.Glaive.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
+    damage: new Damage("2d6", "2d10"),
+    pages: [109]
+}
 
 WEAPONS.Glaive_guisarme[SOURCE.AEG.id] = new Weapon({
     name: "Glaive-guisarme",
@@ -6918,6 +6935,11 @@ WEAPONS.Glaive_guisarme[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_GLAIVE_GUISARME_HALBERD_HOOK_FAUCHARD
     ]
 })
+WEAPONS.Glaive_guisarme.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
+    damage: new Damage("4d4", "4d6"),
+    pages: [109]
+}
 
 const AEG_POLEARM_GUISARME_HISTORY = {
     pages: [89],
@@ -7142,6 +7164,11 @@ WEAPONS.Military_fork[SOURCE.AEG.id] = new Weapon({
         AEG_IMAGE_POLEARMS_LUCERNE_PARTISAN_MILITARY_FORK_RANSEUR_SPETUM_VOULGE
     ]
 })
+WEAPONS.Military_fork.attack_mode[ATTACK_MODE.RECEIVE_CHARGE_L.id][SOURCE.AEG.id] = {
+    name: ATTACK_MODE.RECEIVE_CHARGE_L.name,
+    damage: new Damage("2d8", "4d4"),
+    pages: [109]
+}
 
 WEAPONS.Partisan[SOURCE.AEG.id] = new Weapon({
     name: "Partisan",
