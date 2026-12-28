@@ -301,11 +301,21 @@ DUNGEON_MASTER_GUIDE.chapters.push({
                     attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.IDENTIFY]
                 }
             ],
-            // sections: [
-            //     {
-            //         id:
-            //     }
-            // ]
+            sections: [
+                {
+                    id: 'categories-of-magical-items',
+                    heading: 'Categories of Magical Items',
+                    entries: [
+                        {
+                            page_number: '213',
+                            entry: [
+                                `**Boots:** All magical boots expand or shrink to fit the wearer, from halfling to giant size.`
+                            ],
+                            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.MAGIC_ITEM_SIZE]
+                        }
+                    ]
+                }
+            ]
         },
         {
             id: 'armor-shields',
