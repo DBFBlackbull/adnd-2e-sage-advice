@@ -1465,7 +1465,7 @@ DRAGON_MAGAZINES[152] = {
             answer: [
                 `The term "radiates" indicates there is a magical aura which cannot be seen, touched, tasted, or smelled but can be detected with the proper divination; a ring can radiate magic, a dragon can radiate evil, and so on. While the DM might rule that an aura might be detectable without magical aid, magical items usually are found only with ***detect magic*** spells or by experimenting with them to test for unusual properties.`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION],
+            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.IDENTIFY],
         },
         {
             page_number: '8',
