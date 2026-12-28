@@ -49,7 +49,7 @@ const ATTRIBUTE = {
     INTELLIGENCE_VS_ILLUSIONS: {id: "Int vs illusion", title: "High Intelligence illusion immunity"},
     D30: {id: "d30", title: "What comes after a d20?"},
     SCROLL: {id: "Scroll", title: "Scroll rules and limitations"},
-    MAGIC_ITEM_SIZE: {id: "Magic item size", title: "Who fit magic items?"},
+    MAGIC_ITEM_SIZE: {id: "Magic item size", title: "Who fit magic items?"}, //add note from DMG that boots fit their wearer
     PANTHEON: {id: "Pantheon", title: "Pantheon of the Month"},
     MONSTER_ABILITY_SCORES: {id: "Monster Ability Scores"},
     NAT1_SAVING_THROW: {id: "Nat1 save", title: "Nat 1 Saving Throw always fails"},
@@ -57,6 +57,7 @@ const ATTRIBUTE = {
     DISPEL_MAGIC: {id: 'Dispel Magic'},
     TURN_UNDEAD: {id: 'Turn Undead'},
     INVISIBILITY: {id: 'Invisibility'},
+    IDENTIFY: {id: 'Identify', title: 'Identifying magic items'},
     CHARM: {id: 'Charm'},
     BLINDNESS: {id: 'Blindness', title: 'Blindness/Darkness'},
     DEAFNESS: {id: 'Deafness'},

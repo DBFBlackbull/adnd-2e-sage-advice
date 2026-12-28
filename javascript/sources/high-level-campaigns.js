@@ -187,7 +187,7 @@ DUNGEON_MASTER_OPTION_HIGH_LEVEL_CAMPAIGNS.chapters.push({
                                 `The spell also requires the caster to handle the item, and a good way to keep magic under control in a campaign is to require the caster to actually wear or wield the item as it was intended. This requirement means some cursed items are going to affect the caster.`,
                                 `Be sure to impose the eight-point temporary Constitution loss the spell inflicts (which provides enemies with an excellent opportunity to attack the weakened spellcaster). Note that there is a limit to the number different magical properties this spell can reveal during a single casting and that the exact number of charges and magical pluses are never revealed.`
                             ],
-                            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL],
+                            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL, ATTRIBUTE.IDENTIFY],
                         },
                         {
                             page_number: '72',
@@ -895,7 +895,7 @@ DUNGEON_MASTER_OPTION_HIGH_LEVEL_CAMPAIGNS.chapters.push({
                                 `Tasting a potion gives the character a minor clue as to the potion's effects. For example, a *potion of levitation* or a *potion of flying* might make the character feel light. Often the effect from tasting a potion is not immediately obvious, and the character must attempt some action before any effects are revealed. In the previous example, the taster might feel nothing initially but might walk with a bouncing gait or feel light-footed when walking. A potion's taste, smell, and texture might help identify it, but this tends to be unreliable because potions with identical effects can look, feel, smell, and taste differently if they were made in different laboratories or concocted at different times.`
                             ],
                             comment: `"potions that are permanent in nature" again should be changed to "potions that are instantaneous in nature" to be consistent with the Wizard's Spell Compendium.`,
-                            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL, ATTRIBUTE.DISPEL_MAGIC],
+                            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL, ATTRIBUTE.DISPEL_MAGIC, ATTRIBUTE.IDENTIFY],
                         },
                         {
                             page_number: '83',

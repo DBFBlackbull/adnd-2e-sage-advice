@@ -427,7 +427,7 @@ DRAGON_MAGAZINES[148] = {
             answer: [
                 `There is no error in the spell's description, but you have made an erroneous statement. The ***identify*** spell does not detect magic or its strength; it reveals an item's functions and charges. A ***ring of three wishes*** has only three charges, so it is faintly charged. Smart wizards use a ***detect magic*** spell, which can determine magical strength and type, before casting ***identify***.`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL],
+            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL, ATTRIBUTE.IDENTIFY],
         },
     ],
 };
@@ -1473,7 +1473,7 @@ DRAGON_MAGAZINES[152] = {
             answer: [
                 `The best way to get an item's exact charges or pluses is to start with an ***identify*** spell to determine the approximate number, then use a ***contact other plane*** or ***commune*** spell to get the exact number. The DM has to decide what sages can do in his campaign, but giving a sage a chance to determine an item's exact pluses is reasonable. Sages have no way to determine charges; a wand with one charge looks exactly like a wand with 99 charges. If the item was first studied with ***detect magic*** and ***identify*** spells, a sage could study the item for additional clues about who made and enchanted it and stand a good chance of guessing its powers. This would require a sage with knowledge of folklore, history, or both.`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL],
+            attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.SPELL, ATTRIBUTE.IDENTIFY],
         },
         {
             page_number: '8',
@@ -10777,7 +10777,7 @@ DRAGON_MAGAZINES[225] = {
                 `Items with specific triggers or command words are trickier. Usually, the owner will have to visit the local sage, bard, or high-level spellcaster to get some clue about how to start experimenting with the item. Some DMs devise intricate puzzles their players must solve before their characters can use their items. It all depends on how rare and wonderful the DM wants to make magic. If players have to work hard for their magic they tend to appreciate it more.`,
                 `Note that intelligent items such as swords might be able to tell their owners what their powers are (though they don't always do so). Also, nothing beats instructions from the previous owner when trying to figure out a magical item's properties. Taking a few prisoners and negotiating with them carefully can be well worth the effort.`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.SPELL],
+            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.SPELL,ATTRIBUTE.IDENTIFY],
         },
         {
             page_number: '82-83',
@@ -14341,7 +14341,7 @@ Saving Throw: None or neg.`,
                 `Other "magical constructs" include the various wall spells, golems, simulacrums, and homonculi.`,
                 `Items or creatures that have been merely altered by magic, such as by an ***enlarge***, ***polymorph***, or ***shapechange*** spell, are not "magical constructs."`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION],
+            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.IDENTIFY],
         },
         {
             page_number: '18',
@@ -14496,7 +14496,7 @@ DRAGON_MAGAZINES[245] = {
                 `Generally, an ***identify*** spell should give a false indication when used on a cursed item—usually revealing a power (or magical bonus) the item merely seems to have. In the case of a ***cloak of poisonousness***, an ***identify*** spell probably indicates a powerful magical bonus of some kind. Note that many DMs require an ***identify*** caster actually to wear or use the item being probed (the spell description merely requires that the caster touch the item); anyone putting on a ***cloak of poisonousness***—even for purposes of an ***identify*** spell—is instantly slain, which makes the item's power pretty obvious. In other cases, a cursed item won't reveal itself until the user is actually under stress or in danger. For example, a wizard could examine a pair of ***boots of dancing*** without suffering any harm, perhaps falsely determining that they were ***boots of striding and springing***, and nobody would be any the wiser until some poor sap wears them into combat.`,
                 `Groups who are really wary of cursed items use ***commune*** or ***contact other plane*** to confirm that their magical items are indeed beneficial before trusting them. Note that these two spells can help determine an item's exact bonuses or charges (or at least narrow down the range of possibilities).`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.SPELL],
+            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.SPELL,ATTRIBUTE.IDENTIFY],
         },
         {
             page_number: '18',
@@ -19085,7 +19085,7 @@ DRAGON_MAGAZINES[269] = {
                 `Delvesonns do lose Constitution when using their ***identify*** granted power. It is only a temporary loss. (See the spell description.) Although a delvesonn technically has unlimited use of the ***identify*** spell, the character's Constitution score sets a practical limit to the power's use.`,
                 `In general, creatures cannot escape the penalties associated with casting a particular spell unless there is a rule that specially exempts them (as is the case with specialty priests of Azuth).`
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.SPELL,ATTRIBUTE.CLASS],
+            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.SPELL,ATTRIBUTE.CLASS,ATTRIBUTE.IDENTIFY],
         },
         {
             page_number: '112',
@@ -19439,7 +19439,7 @@ DRAGON_MAGAZINES[270] = {
 **Plant Control:** Can the character make a flower open or close?<br>
 **Water Breathing:** Time for a dip in the horse trough. (If the test fails, at least the character gets a bath.)`,
             ],
-            attributes: [GAME_SYSTEM.SECOND_EDITION],
+            attributes: [GAME_SYSTEM.SECOND_EDITION,ATTRIBUTE.IDENTIFY],
         },
     ]
 };
