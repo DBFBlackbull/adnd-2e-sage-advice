@@ -11,6 +11,7 @@ const phb1 = require(path.join(jsFolder, 'sources','players-handbook-1st-print.j
 const phb11 = require(path.join(jsFolder, 'sources','players-handbook-11th-print.js'));
 const phbr = require(path.join(jsFolder, 'sources','players-handbook-revised.js'));
 const dmg = require(path.join(jsFolder, 'sources','dungeon-master-guide.js'));
+const dmgr1 = require(path.join(jsFolder, 'sources','dmgr1-campaign-sourcebook-and-catacomb-guide.js'));
 const age = require(path.join(jsFolder, 'sources','arms-and-equipment-guide.js'));
 const fightersHandbook1 = require(path.join(jsFolder, 'sources','the-complete-fighters-handbook-1st-print.js'));
 const fightersHandbook11 = require(path.join(jsFolder, 'sources','the-complete-fighters-handbook-11th-print.js'));
@@ -39,6 +40,7 @@ let html = pug.renderFile(path.join(pugFolder, 'index', 'main.pug'), {
     phb11: phb11,
     phbr: phbr,
     dmg: dmg,
+    dmgr1: dmgr1,
     age: age,
     combatAndTactics: combatAndTactics,
     spellsAndMagic: spellsAndMagic,

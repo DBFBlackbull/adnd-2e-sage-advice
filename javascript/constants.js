@@ -1,6 +1,7 @@
 const SOURCE = {
     PHB: {id: "PHB", title: "Player’s Handbook"},
     DMG: {id: "DMG", title: "Dungeon Master Guide"},
+    DMGR1: {id: "DMGR1", title: "Campaign Sourcebook and Catacomb Guide"},
     AEG: {id: "AEG", title: "Arms and Equipment Guide"},
     FIGHTERS_HANDBOOK: {id: "Complete Fighters Handbook", title:"The Complete Fighter’s Handbook"},
     PRIESTS_HANDBOOK: {id: "Complete Priests Handbook", title: "The Complete Priest’s Handbook"},
