@@ -289,6 +289,25 @@ DUNGEON_MASTER_GUIDE.chapters.push({
     heading: 'Magical Item Descriptions',
     sections: [
         {
+            id: 'miscellaneous-magic',
+            heading: 'Miscellaneous Magic',
+            entries: [
+                {
+                    page_number: '212',
+                    entry: [
+                        `...`,
+                        `Reveal information about items with care. Initially, describe an item only in the most general of terms: wood, metal, cloth, leather, etc. Allow players to ask questions about the look, feel, and smell of an item. Likewise, do not simply blurt out the properties and powers of an item. Items must be held, or worn, or manipulated before revealing their secrets. Bards, sages, *identify* spells, and so on may be the best (and easiest) determiners of magical qualities, but experimentation and experience are useful and make for good role-playing.`
+                    ],
+                    attributes: [GAME_SYSTEM.SECOND_EDITION, ATTRIBUTE.IDENTIFY]
+                }
+            ],
+            // sections: [
+            //     {
+            //         id:
+            //     }
+            // ]
+        },
+        {
             id: 'armor-shields',
             heading: 'Armor and Shields',
             entries: [
